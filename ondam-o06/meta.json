@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 물결섬 연결 부잔교",
+ "slug": "ondam-o06",
+ "zip": "ondam-o06.zip",
+ "file": "release:ondam-v1/ondam-o06.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/O06.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, O06)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,o06,공공시설,연안 여객항,static,blender,ONDAM,O06,연안,여객항,물결섬,연결,부잔교,선착장",
+ "notes": "공공AX 모델링 시리즈(온담시) O06 · 공공시설/연안 여객항 · BLEND + GLB · 53,002 tris · 애니메이션 0종 · ZIP 1,963,404 bytes · SHA-256 b80dee89bc61513b5a34a2840e8f74935a9b2779689adf6bacc7e27d5a0f7ec2 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

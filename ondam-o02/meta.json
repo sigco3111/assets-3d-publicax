@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 노을끝 방파제 등대",
+ "slug": "ondam-o02",
+ "zip": "ondam-o02.zip",
+ "file": "release:ondam-v1/ondam-o02.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/O02.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, O02)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,o02,건물,연안 여객항,animation,blender,ONDAM,O02,연안,여객항,노을끝,방파제,등대",
+ "notes": "공공AX 모델링 시리즈(온담시) O02 · 건물/연안 여객항 · BLEND + GLB · 38,119 tris · 애니메이션 1종 · ZIP 1,815,337 bytes · SHA-256 950524ac120f7561ae84e6bf7756d33c9bab5ae01ffbfd377334727ab6c834a3 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 건물"
+}

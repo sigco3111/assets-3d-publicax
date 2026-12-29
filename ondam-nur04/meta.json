@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 이동식 운석 표본함",
+ "slug": "ondam-nur04",
+ "zip": "ondam-nur04.zip",
+ "file": "release:ondam-v1/ondam-nur04.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/NUR04.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, NUR04)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,nur04,가구와 소품,찾아가는 별빛 교실,animation,blender,ONDAM,NUR04,이동식,운석,표본함,체험,누리별,과학관",
+ "notes": "공공AX 모델링 시리즈(온담시) NUR04 · 가구와 소품/찾아가는 별빛 교실 · BLEND + GLB · 11,662 tris · 애니메이션 1종 · ZIP 702,726 bytes · SHA-256 0f7e5dc9ded7c142a9da129e909a74c16a4ebeb55fa8fb3f6302c3b474bbbbbb · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

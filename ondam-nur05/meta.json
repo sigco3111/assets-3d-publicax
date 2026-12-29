@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 별 관측용 접이 의자",
+ "slug": "ondam-nur05",
+ "zip": "ondam-nur05.zip",
+ "file": "release:ondam-v1/ondam-nur05.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/NUR05.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, NUR05)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,nur05,가구와 소품,찾아가는 별빛 교실,static,blender,ONDAM,NUR05,관측용,접이,의자,체험,누리별,과학관",
+ "notes": "공공AX 모델링 시리즈(온담시) NUR05 · 가구와 소품/찾아가는 별빛 교실 · BLEND + GLB · 9,672 tris · 애니메이션 0종 · ZIP 591,919 bytes · SHA-256 5f2e817e36a2af5cc584669f2f8bb898027be696ae917d9cabacb24d87440c80 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

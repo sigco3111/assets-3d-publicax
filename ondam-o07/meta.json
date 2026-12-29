@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 쌍기둥 계선주와 굵은 밧줄",
+ "slug": "ondam-o07",
+ "zip": "ondam-o07.zip",
+ "file": "release:ondam-v1/ondam-o07.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/O07.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, O07)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,o07,공공시설,연안 여객항,static,blender,ONDAM,O07,연안,여객항,쌍기둥,계선주와,굵은,밧줄",
+ "notes": "공공AX 모델링 시리즈(온담시) O07 · 공공시설/연안 여객항 · BLEND + GLB · 41,369 tris · 애니메이션 0종 · ZIP 2,559,777 bytes · SHA-256 e59a3272a237efdfd73eb8ee09b03cbc0e6102036b311052b05363a2d05cd032 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

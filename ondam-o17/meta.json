@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 통발과 갯게",
+ "slug": "ondam-o17",
+ "zip": "ondam-o17.zip",
+ "file": "release:ondam-v1/ondam-o17.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/O17.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, O17)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,o17,가구와 소품,연안 여객항,static,blender,ONDAM,O17,연안,여객항,통발과,갯게,어촌,낚시",
+ "notes": "공공AX 모델링 시리즈(온담시) O17 · 가구와 소품/연안 여객항 · BLEND + GLB · 38,707 tris · 애니메이션 0종 · ZIP 2,577,067 bytes · SHA-256 3d043cbe6c8dc147214a39c7a97a74038765c8f38a2b35d532594977588712e8 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

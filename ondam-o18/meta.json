@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 바닷바람 관측대",
+ "slug": "ondam-o18",
+ "zip": "ondam-o18.zip",
+ "file": "release:ondam-v1/ondam-o18.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/O18.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, O18)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,o18,공공시설,연안 여객항,animation,blender,ONDAM,O18,연안,여객항,바닷바람,관측대,풍속계,기상",
+ "notes": "공공AX 모델링 시리즈(온담시) O18 · 공공시설/연안 여객항 · BLEND + GLB · 20,456 tris · 애니메이션 1종 · ZIP 1,096,533 bytes · SHA-256 ae755c3a73465ecda78475346dc6245b322017674bce463c16d8fc66f0ae065b · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

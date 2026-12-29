@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 해찬호 소형 어선",
+ "slug": "ondam-o12",
+ "zip": "ondam-o12.zip",
+ "file": "release:ondam-v1/ondam-o12.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/O12.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, O12)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,o12,차량과 교통,연안 여객항,animation,blender,ONDAM,O12,연안,여객항,해찬호,소형,어선",
+ "notes": "공공AX 모델링 시리즈(온담시) O12 · 차량과 교통/연안 여객항 · BLEND + GLB · 120,691 tris · 애니메이션 1종 · ZIP 6,433,729 bytes · SHA-256 c96af4c88ed5471854b0e8b7c03b472522f811f26bfcbde36421d8d22bb1cf0b · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

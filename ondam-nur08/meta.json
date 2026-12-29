@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 별빛 길잡이 반디",
+ "slug": "ondam-nur08",
+ "zip": "ondam-nur08.zip",
+ "file": "release:ondam-v1/ondam-nur08.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/NUR08.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, NUR08)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,nur08,자연과 동물,찾아가는 별빛 교실,animation,blender,ONDAM,NUR08,별빛,길잡이,반디,체험,누리별,과학관",
+ "notes": "공공AX 모델링 시리즈(온담시) NUR08 · 자연과 동물/찾아가는 별빛 교실 · BLEND + GLB · 27,675 tris · 애니메이션 1종 · ZIP 1,603,193 bytes · SHA-256 5455c2a326862b90283a0c174d99602da0bd3784cfeb5ac3d4c42598fbc7c092 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 자연"
+}

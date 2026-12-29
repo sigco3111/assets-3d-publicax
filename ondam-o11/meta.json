@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 해솔 연안 순찰정",
+ "slug": "ondam-o11",
+ "zip": "ondam-o11.zip",
+ "file": "release:ondam-v1/ondam-o11.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/O11.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, O11)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,o11,차량과 교통,연안 여객항,animation,blender,ONDAM,O11,연안,여객항,해솔,순찰정",
+ "notes": "공공AX 모델링 시리즈(온담시) O11 · 차량과 교통/연안 여객항 · BLEND + GLB · 59,745 tris · 애니메이션 1종 · ZIP 2,878,033 bytes · SHA-256 7f9b9d001f1003152b2e9d8970811f0ed01dd40544829209a534e743603ade90 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

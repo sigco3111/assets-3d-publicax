@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 파도 3호 쌍동 여객선",
+ "slug": "ondam-o01",
+ "zip": "ondam-o01.zip",
+ "file": "release:ondam-v1/ondam-o01.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/O01.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, O01)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,o01,차량과 교통,연안 여객항,animation,blender,ONDAM,O01,연안,여객항,파도,3호,쌍동,여객선",
+ "notes": "공공AX 모델링 시리즈(온담시) O01 · 차량과 교통/연안 여객항 · BLEND + GLB · 150,011 tris · 애니메이션 1종 · ZIP 6,510,312 bytes · SHA-256 42e1aba3a3f466d3fb4508065952ae1f699545459337720cc3e6012c63c25bdd · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

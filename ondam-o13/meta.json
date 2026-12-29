@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 너울막이 소파블록",
+ "slug": "ondam-o13",
+ "zip": "ondam-o13.zip",
+ "file": "release:ondam-v1/ondam-o13.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/O13.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, O13)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,o13,공공시설,연안 여객항,static,blender,ONDAM,O13,연안,여객항,너울막이,소파블록,방파제,테트라포드",
+ "notes": "공공AX 모델링 시리즈(온담시) O13 · 공공시설/연안 여객항 · BLEND + GLB · 23,170 tris · 애니메이션 0종 · ZIP 1,598,947 bytes · SHA-256 b413a748d530e9a95aa87f59839ef6191e4b5ceb9a1ec2e5950f3f0c982dfbf0 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

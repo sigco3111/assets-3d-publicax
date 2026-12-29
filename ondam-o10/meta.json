@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 밀물과 썰물 체험판",
+ "slug": "ondam-o10",
+ "zip": "ondam-o10.zip",
+ "file": "release:ondam-v1/ondam-o10.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/O10.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, O10)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,o10,공공시설,연안 여객항,animation,blender,ONDAM,O10,연안,여객항,밀물과,썰물,체험판,해양교육",
+ "notes": "공공AX 모델링 시리즈(온담시) O10 · 공공시설/연안 여객항 · BLEND + GLB · 13,564 tris · 애니메이션 1종 · ZIP 776,687 bytes · SHA-256 0846d2a8a44fc1b62b10367dfa910838499987b9eae8ffa8d8aeb3ff75667210 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

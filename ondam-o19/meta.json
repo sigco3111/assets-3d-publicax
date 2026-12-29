@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 물결 해변 구조대 초소",
+ "slug": "ondam-o19",
+ "zip": "ondam-o19.zip",
+ "file": "release:ondam-v1/ondam-o19.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/O19.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, O19)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,o19,건물,연안 여객항,static,blender,ONDAM,O19,연안,여객항,물결,해변,구조대,초소",
+ "notes": "공공AX 모델링 시리즈(온담시) O19 · 건물/연안 여객항 · BLEND + GLB · 46,329 tris · 애니메이션 0종 · ZIP 2,305,813 bytes · SHA-256 b76e73ed3c504e91e1a00a0d16a6f46d9ae49f6b6ad46f029f86114991ed93b6 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 건물"
+}

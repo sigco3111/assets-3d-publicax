@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 바닷속 생태 수조",
+ "slug": "ondam-o16",
+ "zip": "ondam-o16.zip",
+ "file": "release:ondam-v1/ondam-o16.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/O16.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, O16)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,o16,공공시설,연안 여객항,animation,blender,ONDAM,O16,연안,여객항,바닷속,생태,수조,해양",
+ "notes": "공공AX 모델링 시리즈(온담시) O16 · 공공시설/연안 여객항 · BLEND + GLB · 49,102 tris · 애니메이션 1종 · ZIP 3,093,030 bytes · SHA-256 29ed54f49314b6bd30abd014600c6cc3daef58490413d8d1ed3980f6dcf0c83c · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 물결섬 무인발권기",
+ "slug": "ondam-o04",
+ "zip": "ondam-o04.zip",
+ "file": "release:ondam-v1/ondam-o04.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/O04.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, O04)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,o04,공공시설,연안 여객항,animation,blender,ONDAM,O04,연안,여객항,물결섬,무인발권기,무인,발권기",
+ "notes": "공공AX 모델링 시리즈(온담시) O04 · 공공시설/연안 여객항 · BLEND + GLB · 13,655 tris · 애니메이션 1종 · ZIP 757,705 bytes · SHA-256 8d959e6bfc80e1f900f1677c08b228c2f94f133b2c47b05dfa068ea54563cd59 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

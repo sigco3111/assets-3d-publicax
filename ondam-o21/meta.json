@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 부두의 갈매기 한 쌍",
+ "slug": "ondam-o21",
+ "zip": "ondam-o21.zip",
+ "file": "release:ondam-v1/ondam-o21.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/O21.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, O21)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,o21,자연과 동물,연안 여객항,animation,blender,ONDAM,O21,연안,여객항,부두의,갈매기,동물,바닷새",
+ "notes": "공공AX 모델링 시리즈(온담시) O21 · 자연과 동물/연안 여객항 · BLEND + GLB · 60,722 tris · 애니메이션 1종 · ZIP 3,603,626 bytes · SHA-256 3e13769dc632a5d5b035c9c2d005c6ea393042c6c4289b771a64de9e1ea28b6d · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 자연"
+}
