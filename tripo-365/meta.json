@@ -1,0 +1,15 @@
+{
+ "name": "공공AX Tripo · VT30 25 주홍 사막기록원",
+ "slug": "tripo-365",
+ "zip": "tripo-365.zip",
+ "file": "release:tripo-v1/tripo-365.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.1.0/TRIPO-365.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, TRIPO-365)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,tripo,tripo-365,인물,버튜버,static,ai-generated,Tripo,Max,desert,wanderer,model",
+ "notes": "AI 생성물(Tripo Max) · 공공AX 모델링 시리즈(Tripo Max) TRIPO-365 · 인물/버튜버 · GLB · 99,036 tris · 애니메이션 0종 · ZIP 4,812,464 bytes · SHA-256 dcca1b57ac2da49373e4c4b7176d45e3e628ad0d0d9428557ffcf7df8f66f8a3 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 캐릭터"
+}
