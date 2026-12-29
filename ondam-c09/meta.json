@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 맞은편 2인 열람석",
+ "slug": "ondam-c09",
+ "zip": "ondam-c09.zip",
+ "file": "ondam-c09/ondam-c09.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/C09.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, C09)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,c09,공공시설,시립도서관,static,blender,ONDAM,C09,맞은편,2인,열람석,열람실,공부",
+ "notes": "공공AX 모델링 시리즈(온담시) C09 · 공공시설/시립도서관 · BLEND + GLB · 13,900 tris · 애니메이션 0종 · ZIP 759,645 bytes · SHA-256 1da3d520ac6a04404feb300d720223e2463e27760c727e752fab53c10a7d01a2 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

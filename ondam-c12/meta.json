@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 공동 열람 테이블",
+ "slug": "ondam-c12",
+ "zip": "ondam-c12.zip",
+ "file": "ondam-c12/ondam-c12.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/C12.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, C12)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,c12,공공시설,시립도서관,static,blender,ONDAM,C12,공동,열람,테이블,작업대",
+ "notes": "공공AX 모델링 시리즈(온담시) C12 · 공공시설/시립도서관 · BLEND + GLB · 7,600 tris · 애니메이션 0종 · ZIP 384,777 bytes · SHA-256 b6c55b3e36956034b22381067c2e6751d7b9eaa78f99e4f681b6eb9beda4a920 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 별마루 공원 정문",
+ "slug": "ondam-byl05",
+ "zip": "ondam-byl05.zip",
+ "file": "ondam-byl05/ondam-byl05.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/BYL05.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, BYL05)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,byl05,건물,별마루 공원 시설,static,blender,ONDAM,BYL05,별마루,공원,정문,공공,방문객",
+ "notes": "공공AX 모델링 시리즈(온담시) BYL05 · 건물/별마루 공원 시설 · BLEND + GLB · 26,606 tris · 애니메이션 0종 · ZIP 1,384,313 bytes · SHA-256 db65874fc4826cabf302141a49d9164555f4e99eea58559eaf92139349b30584 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 건물"
+}

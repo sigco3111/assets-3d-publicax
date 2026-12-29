@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 집중 열람 부스",
+ "slug": "ondam-c11",
+ "zip": "ondam-c11.zip",
+ "file": "ondam-c11/ondam-c11.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/C11.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, C11)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,c11,공공시설,시립도서관,animation,blender,ONDAM,C11,집중,열람,부스,도서관,개인",
+ "notes": "공공AX 모델링 시리즈(온담시) C11 · 공공시설/시립도서관 · BLEND + GLB · 5,495 tris · 애니메이션 1종 · ZIP 360,887 bytes · SHA-256 ed878549333dbf89027a4a1f99316b5d0a57a5ed70b3c350e4c9aa01630a8cc6 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

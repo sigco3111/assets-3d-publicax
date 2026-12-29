@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 공원 종합 안내도",
+ "slug": "ondam-byl07",
+ "zip": "ondam-byl07.zip",
+ "file": "ondam-byl07/ondam-byl07.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/BYL07.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, BYL07)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,byl07,공공시설,별마루 공원 시설,static,blender,ONDAM,BYL07,공원,종합,안내도,별마루,공공,방문객",
+ "notes": "공공AX 모델링 시리즈(온담시) BYL07 · 공공시설/별마루 공원 시설 · BLEND + GLB · 4,215 tris · 애니메이션 0종 · ZIP 359,625 bytes · SHA-256 a8a2eca3fe7b9d8ccd73d0f6b576388df688599341881791fbaea83f7cc38db7 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 비접촉 손세정 스탠드",
+ "slug": "ondam-b20",
+ "zip": "ondam-b20.zip",
+ "file": "ondam-b20/ondam-b20.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/B20.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, B20)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,b20,가구와 소품,공공 인테리어,static,blender,ONDAM,B20,공공,인테리어,비접촉,손세정,스탠드",
+ "notes": "공공AX 모델링 시리즈(온담시) B20 · 가구와 소품/공공 인테리어 · BLEND + GLB · 5,260 tris · 애니메이션 0종 · ZIP 317,734 bytes · SHA-256 2e4d871adbbf15e867555b3b7e316c21395bdf748cc5bad2776be0c0b5a8bbbb · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

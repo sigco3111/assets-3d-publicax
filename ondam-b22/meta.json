@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 엘리베이터와 승강장",
+ "slug": "ondam-b22",
+ "zip": "ondam-b22.zip",
+ "file": "ondam-b22/ondam-b22.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/B22.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, B22)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,b22,건물,공공 인테리어,animation,blender,ONDAM,B22,공공,인테리어,엘리베이터와,승강장,승강기,리프트",
+ "notes": "공공AX 모델링 시리즈(온담시) B22 · 건물/공공 인테리어 · BLEND + GLB · 12,612 tris · 애니메이션 1종 · ZIP 639,925 bytes · SHA-256 ab2cb126a30e15e549cfede62c60111048c85715d7b74fc423d1221576c9f80f · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 건물"
+}

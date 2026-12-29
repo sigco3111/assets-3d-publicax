@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 층별 평면 안내도",
+ "slug": "ondam-b21",
+ "zip": "ondam-b21.zip",
+ "file": "ondam-b21/ondam-b21.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/B21.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, B21)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,b21,가구와 소품,공공 인테리어,static,blender,ONDAM,B21,공공,인테리어,층별,평면,안내도,사인",
+ "notes": "공공AX 모델링 시리즈(온담시) B21 · 가구와 소품/공공 인테리어 · BLEND + GLB · 4,897 tris · 애니메이션 0종 · ZIP 357,514 bytes · SHA-256 2c3836919dfa0147d63c3382df2778bfe8113fa0e8f516c1551b2aa7b518fbf8 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

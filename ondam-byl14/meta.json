@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 숲길 전망 쌍안경",
+ "slug": "ondam-byl14",
+ "zip": "ondam-byl14.zip",
+ "file": "ondam-byl14/ondam-byl14.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/BYL14.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, BYL14)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,byl14,공공시설,별마루 공원 시설,animation,blender,ONDAM,BYL14,숲길,전망,쌍안경,별마루,공공,방문객",
+ "notes": "공공AX 모델링 시리즈(온담시) BYL14 · 공공시설/별마루 공원 시설 · BLEND + GLB · 4,861 tris · 애니메이션 1종 · ZIP 357,761 bytes · SHA-256 a6d579d7c5863f62001b126d3252ea6ac99276b31dd816cd5639d7ad450c9260 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}
