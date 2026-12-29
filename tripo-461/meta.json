@@ -1,0 +1,15 @@
+{
+ "name": "공공AX Tripo · 저층 벽돌 건물 4K",
+ "slug": "tripo-461",
+ "zip": "tripo-461.zip",
+ "file": "release:tripo-v1/tripo-461.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.1.0/TRIPO-461.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, TRIPO-461)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,tripo,tripo-461,건물,주거 건물,static,ai-generated,Tripo,Max,주거,brick,building,model",
+ "notes": "AI 생성물(Tripo Max) · 공공AX 모델링 시리즈(Tripo Max) TRIPO-461 · 건물/주거 건물 · GLB · 244,910 tris · 애니메이션 0종 · ZIP 7,508,596 bytes · SHA-256 f5293b506bc2d40d4e9af1b403ad2f999a4a4f9ad311c1a964caf4c760880dc9 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 건물"
+}

@@ -1,0 +1,15 @@
+# 공공AX Tripo · 저층 벽돌 건물 4K
+
+- 라이선스: CC-BY 4.0
+- 출처: https://obundh.github.io/public-ax-assets/
+- 원본 파일: https://github.com/obundh/public-ax-assets/releases/download/v1.1.0/TRIPO-461.zip
+- 제작자: obundh (공공AX 모델링 시리즈, Tripo Max)
+- 수집일: 2026-12-29
+- 형식: GLB, 244,910 삼각형, 애니메이션 0종
+- 분류: 건물 / 주거 건물 / 건축과 생활
+- 파일: tripo-461.zip (릴리스 tripo-v1)
+- SHA-256: f5293b506bc2d40d4e9af1b403ad2f999a4a4f9ad311c1a964caf4c760880dc9
+
+Tripo Max 생성 모델 · 주거 건물 · GLB 원본
+
+표기: 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, TRIPO-461)
