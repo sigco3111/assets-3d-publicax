@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 관절형 이동 진찰등",
+ "slug": "ondam-d07",
+ "zip": "ondam-d07.zip",
+ "file": "ondam-d07/ondam-d07.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/D07.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, D07)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,d07,공공시설,보건소와 재활실,animation,blender,ONDAM,D07,보건소와,재활실,관절형,이동,진찰등,병원",
+ "notes": "공공AX 모델링 시리즈(온담시) D07 · 공공시설/보건소와 재활실 · BLEND + GLB · 11,636 tris · 애니메이션 1종 · ZIP 670,175 bytes · SHA-256 306745d905decfbb482d18e619d951eeadb8642c266af98e56c611d2edf07182 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

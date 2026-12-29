@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 펼친 책 조형 사인",
+ "slug": "ondam-c24",
+ "zip": "ondam-c24.zip",
+ "file": "ondam-c24/ondam-c24.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/C24.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, C24)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,c24,공공시설,시립도서관,static,blender,ONDAM,C24,펼친,조형,사인,도서관,상징",
+ "notes": "공공AX 모델링 시리즈(온담시) C24 · 공공시설/시립도서관 · BLEND + GLB · 6,915 tris · 애니메이션 0종 · ZIP 443,113 bytes · SHA-256 dcaed79be0121b653f8b99180f4856b90a5bfa7f9abecb6c4e4d1975e2f9a049 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

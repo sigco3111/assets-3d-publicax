@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 오디오북 청취석",
+ "slug": "ondam-c19",
+ "zip": "ondam-c19.zip",
+ "file": "ondam-c19/ondam-c19.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/C19.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, C19)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,c19,공공시설,시립도서관,static,blender,ONDAM,C19,오디오북,청취석,도서관,듣는책,디지털",
+ "notes": "공공AX 모델링 시리즈(온담시) C19 · 공공시설/시립도서관 · BLEND + GLB · 13,029 tris · 애니메이션 0종 · ZIP 731,914 bytes · SHA-256 83616cf8acf8e9253e224580669559c687d69aed12795c0ad5cd0a55c0f84a18 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

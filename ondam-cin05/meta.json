@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 고리 달의 첫 기차 야외 스크린",
+ "slug": "ondam-cin05",
+ "zip": "ondam-cin05.zip",
+ "file": "ondam-cin05/ondam-cin05.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/CIN05.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, CIN05)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,cin05,공공시설,솔바람 야외 영화제,animation,blender,ONDAM,CIN05,고리,달의,기차,야외,스크린,공원",
+ "notes": "공공AX 모델링 시리즈(온담시) CIN05 · 공공시설/솔바람 야외 영화제 · BLEND + GLB · 49,268 tris · 애니메이션 1종 · ZIP 1,934,606 bytes · SHA-256 78a5e1adbf21b4e05ea337f8f11376fa29577db6bedde457fa3dea03e9640d16 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

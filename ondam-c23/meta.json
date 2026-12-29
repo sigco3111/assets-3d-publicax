@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 동네 작은 책집",
+ "slug": "ondam-c23",
+ "zip": "ondam-c23.zip",
+ "file": "ondam-c23/ondam-c23.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/C23.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, C23)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,c23,공공시설,시립도서관,animation,blender,ONDAM,C23,동네,작은,책집,야외,공원",
+ "notes": "공공AX 모델링 시리즈(온담시) C23 · 공공시설/시립도서관 · BLEND + GLB · 7,487 tris · 애니메이션 1종 · ZIP 458,045 bytes · SHA-256 094478ad7ebfb3d83ed748b15ab2d0d0790594f19c1c490564110f3adbf2d848 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

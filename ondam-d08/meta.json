@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 세 폭 진료 가림막",
+ "slug": "ondam-d08",
+ "zip": "ondam-d08.zip",
+ "file": "ondam-d08/ondam-d08.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/D08.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, D08)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,d08,공공시설,보건소와 재활실,animation,blender,ONDAM,D08,보건소와,재활실,진료,가림막,병원,보건소",
+ "notes": "공공AX 모델링 시리즈(온담시) D08 · 공공시설/보건소와 재활실 · BLEND + GLB · 26,160 tris · 애니메이션 1종 · ZIP 1,455,089 bytes · SHA-256 ad03619196143b8dc1a93e8b1a0841f145ae320a9e114dcce0365fb7adf7d8da · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 방문 보건 가방",
+ "slug": "ondam-d15",
+ "zip": "ondam-d15.zip",
+ "file": "ondam-d15/ondam-d15.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/D15.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, D15)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,d15,공공시설,보건소와 재활실,animation,blender,ONDAM,D15,보건소와,재활실,방문,보건,가방,방문건강",
+ "notes": "공공AX 모델링 시리즈(온담시) D15 · 공공시설/보건소와 재활실 · BLEND + GLB · 19,098 tris · 애니메이션 1종 · ZIP 851,549 bytes · SHA-256 5ad36b93174d7e08d1a7ed3d3afca8b09f6d38f75b8ab43b5fc0a04a26d94f74 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

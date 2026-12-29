@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 계단식 독서 마루",
+ "slug": "ondam-c17",
+ "zip": "ondam-c17.zip",
+ "file": "ondam-c17/ondam-c17.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/C17.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, C17)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,c17,공공시설,시립도서관,static,blender,ONDAM,C17,계단식,독서,마루,도서관,계단",
+ "notes": "공공AX 모델링 시리즈(온담시) C17 · 공공시설/시립도서관 · BLEND + GLB · 27,130 tris · 애니메이션 0종 · ZIP 1,447,731 bytes · SHA-256 a691c13fec0478729a5df3dcf68bfe8f9a07b83a9704dbb777ffc4e4eced9832 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

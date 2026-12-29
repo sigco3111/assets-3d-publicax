@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 조명식 시력표",
+ "slug": "ondam-d04",
+ "zip": "ondam-d04.zip",
+ "file": "ondam-d04/ondam-d04.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/D04.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, D04)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,d04,공공시설,보건소와 재활실,static,blender,ONDAM,D04,보건소와,재활실,조명식,시력표,검진,안과",
+ "notes": "공공AX 모델링 시리즈(온담시) D04 · 공공시설/보건소와 재활실 · BLEND + GLB · 9,157 tris · 애니메이션 0종 · ZIP 561,953 bytes · SHA-256 a88154a4b490d574c84f3aaa98e6372693973ee96e9d5ea366aae1c96fc0350c · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

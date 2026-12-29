@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 자동심장충격기 보관함",
+ "slug": "ondam-d16",
+ "zip": "ondam-d16.zip",
+ "file": "ondam-d16/ondam-d16.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/D16.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, D16)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,d16,공공시설,보건소와 재활실,animation,blender,ONDAM,D16,보건소와,재활실,자동심장충격기,보관함,응급,장비",
+ "notes": "공공AX 모델링 시리즈(온담시) D16 · 공공시설/보건소와 재활실 · BLEND + GLB · 8,696 tris · 애니메이션 1종 · ZIP 475,580 bytes · SHA-256 d0846649735e1caeccbf4f09222e15a61f31b67bc03834464f77be2daa10f3fb · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}
