@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 원형 회전 놀이대",
+ "slug": "ondam-i24",
+ "zip": "ondam-i24.zip",
+ "file": "ondam-i24/ondam-i24.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/I24.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, I24)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,i24,공공시설,공원과 수변 휴식 공간,animation,blender,ONDAM,I24,공원과,수변,휴식,공간,원형,회전",
+ "notes": "공공AX 모델링 시리즈(온담시) I24 · 공공시설/공원과 수변 휴식 공간 · BLEND + GLB · 18,768 tris · 애니메이션 1종 · ZIP 967,942 bytes · SHA-256 8e668dd4b7df42d50bd9591180ebf6cef3d2e01a64734c71b586bb6fdaaef0ba · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

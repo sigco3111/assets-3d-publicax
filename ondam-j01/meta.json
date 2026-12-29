@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 온담시 지상 소화전",
+ "slug": "ondam-j01",
+ "zip": "ondam-j01.zip",
+ "file": "ondam-j01/ondam-j01.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/J01.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, J01)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,j01,공공시설,도시 관리와 안전,static,blender,ONDAM,J01,도시,관리와,안전,지상,소화전",
+ "notes": "공공AX 모델링 시리즈(온담시) J01 · 공공시설/도시 관리와 안전 · BLEND + GLB · 15,537 tris · 애니메이션 0종 · ZIP 797,330 bytes · SHA-256 048c81e9a69d1b10eae7ff9248aedd30bb76a82c30d7f21b1879e6d318b01b7d · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

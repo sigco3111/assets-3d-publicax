@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 견인형 이동 조명탑",
+ "slug": "ondam-j16",
+ "zip": "ondam-j16.zip",
+ "file": "ondam-j16/ondam-j16.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/J16.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, J16)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,j16,공공시설,도시 관리와 안전,animation,blender,ONDAM,J16,도시,관리와,안전,견인형,이동,조명탑",
+ "notes": "공공AX 모델링 시리즈(온담시) J16 · 공공시설/도시 관리와 안전 · BLEND + GLB · 23,916 tris · 애니메이션 1종 · ZIP 1,115,301 bytes · SHA-256 e4bd7ceeee150d83fcf403197e3fa6604c8443ff36425106eeb9e0346c032b17 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

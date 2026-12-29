@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 제설함과 눈삽",
+ "slug": "ondam-j24",
+ "zip": "ondam-j24.zip",
+ "file": "ondam-j24/ondam-j24.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/J24.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, J24)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,j24,공공시설,도시 관리와 안전,animation,blender,ONDAM,J24,도시,관리와,안전,제설함과,눈삽,제설함",
+ "notes": "공공AX 모델링 시리즈(온담시) J24 · 공공시설/도시 관리와 안전 · BLEND + GLB · 9,356 tris · 애니메이션 1종 · ZIP 509,730 bytes · SHA-256 66c58ea3ac803544b7c2f073815b5dbf891c266d0731eb263c80a833533a659c · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

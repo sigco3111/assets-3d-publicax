@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 빈 용기 무인 회수기",
+ "slug": "ondam-j22",
+ "zip": "ondam-j22.zip",
+ "file": "ondam-j22/ondam-j22.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/J22.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, J22)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,j22,공공시설,도시 관리와 안전,animation,blender,ONDAM,J22,도시,관리와,안전,용기,무인,회수기",
+ "notes": "공공AX 모델링 시리즈(온담시) J22 · 공공시설/도시 관리와 안전 · BLEND + GLB · 8,421 tris · 애니메이션 1종 · ZIP 474,164 bytes · SHA-256 12de0ea2400a871239e884dcfd1db350e5a3832c466c2374e4ddf950e5fcbc29 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

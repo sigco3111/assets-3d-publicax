@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 공공 분리배출 거점",
+ "slug": "ondam-j21",
+ "zip": "ondam-j21.zip",
+ "file": "ondam-j21/ondam-j21.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/J21.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, J21)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,j21,공공시설,도시 관리와 안전,static,blender,ONDAM,J21,도시,관리와,안전,공공,분리배출,거점",
+ "notes": "공공AX 모델링 시리즈(온담시) J21 · 공공시설/도시 관리와 안전 · BLEND + GLB · 23,960 tris · 애니메이션 0종 · ZIP 948,302 bytes · SHA-256 b00b917a345d7b4972fd218c9bc2508afc1fb82e2e39e9117fa709ffa9636063 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

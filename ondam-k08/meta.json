@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 솔빛초등학교 본관",
+ "slug": "ondam-k08",
+ "zip": "ondam-k08.zip",
+ "file": "ondam-k08/ondam-k08.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/K08.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, K08)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,k08,건물,공공 건축과 생활 기반 시설,animation,blender,ONDAM,K08,공공,건축과,생활,기반,시설,솔빛초등학교",
+ "notes": "공공AX 모델링 시리즈(온담시) K08 · 건물/공공 건축과 생활 기반 시설 · BLEND + GLB · 49,377 tris · 애니메이션 1종 · ZIP 2,442,797 bytes · SHA-256 5b1adc05a8c53ca5db58b608615c7daebef27ae88aaa5b5359e72f6b45f514b8 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 건물"
+}
