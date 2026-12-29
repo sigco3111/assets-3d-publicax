@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 조립식 공연 무대",
+ "slug": "ondam-m11",
+ "zip": "ondam-m11.zip",
+ "file": "release:ondam-v1/ondam-m11.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/M11.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, M11)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,m11,가구와 소품,지역 축제와 장터,static,blender,ONDAM,M11,지역,축제와,장터,조립식,공연,무대",
+ "notes": "공공AX 모델링 시리즈(온담시) M11 · 가구와 소품/지역 축제와 장터 · BLEND + GLB · 23,938 tris · 애니메이션 0종 · ZIP 918,852 bytes · SHA-256 b60810f2d67e7d8772348d739d36237fe81e57c4079bae283cd8f30303196358 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 강변 수달 보름이 포토존",
+ "slug": "ondam-m24",
+ "zip": "ondam-m24.zip",
+ "file": "release:ondam-v1/ondam-m24.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/M24.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, M24)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,m24,공공시설,지역 축제와 장터,animation,blender,ONDAM,M24,지역,축제와,장터,강변,수달,보름이",
+ "notes": "공공AX 모델링 시리즈(온담시) M24 · 공공시설/지역 축제와 장터 · BLEND + GLB · 42,904 tris · 애니메이션 1종 · ZIP 2,020,500 bytes · SHA-256 4d45aa7e6b70d23c252e2327380a5b7e73b203ea397e59cf59bb57be7433965b · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

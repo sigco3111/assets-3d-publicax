@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 공연장 접이식 의자",
+ "slug": "ondam-m03",
+ "zip": "ondam-m03.zip",
+ "file": "release:ondam-v1/ondam-m03.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/M03.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, M03)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,m03,가구와 소품,지역 축제와 장터,animation,blender,ONDAM,M03,지역,축제와,장터,공연장,접이식,의자",
+ "notes": "공공AX 모델링 시리즈(온담시) M03 · 가구와 소품/지역 축제와 장터 · BLEND + GLB · 7,152 tris · 애니메이션 1종 · ZIP 401,368 bytes · SHA-256 47ab8dc8ea5bf0a75257895285c664c1cba36d0854992560ea17111f0cc80bc2 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

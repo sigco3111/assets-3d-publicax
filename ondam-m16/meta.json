@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 공연용 디지털 믹서",
+ "slug": "ondam-m16",
+ "zip": "ondam-m16.zip",
+ "file": "release:ondam-v1/ondam-m16.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/M16.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, M16)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,m16,가구와 소품,지역 축제와 장터,animation,blender,ONDAM,M16,지역,축제와,장터,공연용,디지털,믹서",
+ "notes": "공공AX 모델링 시리즈(온담시) M16 · 가구와 소품/지역 축제와 장터 · BLEND + GLB · 45,115 tris · 애니메이션 1종 · ZIP 2,127,445 bytes · SHA-256 9e6e064529ce765f53c6b8e953aee5767f5f6a9020a16013bffe4d2cfcc3be45 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

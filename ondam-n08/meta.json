@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 연지 돌무지개다리",
+ "slug": "ondam-n08",
+ "zip": "ondam-n08.zip",
+ "file": "release:ondam-v1/ondam-n08.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/N08.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, N08)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,n08,차량과 교통,전통문화마을,static,blender,ONDAM,N08,연지,돌무지개다리,교량,다리,석교",
+ "notes": "공공AX 모델링 시리즈(온담시) N08 · 차량과 교통/전통문화마을 · BLEND + GLB · 25,460 tris · 애니메이션 0종 · ZIP 1,336,472 bytes · SHA-256 28cc63983ec2cc74a982c421f3df31c04ef85d94bff5de7eab3dba316b60a297 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}
