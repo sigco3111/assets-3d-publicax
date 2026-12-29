@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 직각 곡선 도로",
+ "slug": "ondam-h04",
+ "zip": "ondam-h04.zip",
+ "file": "ondam-h04/ondam-h04.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/H04.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, H04)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,h04,차량과 교통,도로와 보행 공간,static,blender,ONDAM,H04,도로와,보행,공간,직각,곡선,도로",
+ "notes": "공공AX 모델링 시리즈(온담시) H04 · 차량과 교통/도로와 보행 공간 · BLEND + GLB · 29,508 tris · 애니메이션 0종 · ZIP 1,499,047 bytes · SHA-256 f3d3010918f492b07c19846e7b4c857cfa07636c73ecc5262c2dace8342108bf · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

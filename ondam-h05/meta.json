@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 녹지 회전교차로",
+ "slug": "ondam-h05",
+ "zip": "ondam-h05.zip",
+ "file": "ondam-h05/ondam-h05.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/H05.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, H05)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,h05,차량과 교통,도로와 보행 공간,static,blender,ONDAM,H05,도로와,보행,공간,녹지,회전교차로,교차로",
+ "notes": "공공AX 모델링 시리즈(온담시) H05 · 차량과 교통/도로와 보행 공간 · BLEND + GLB · 141,032 tris · 애니메이션 0종 · ZIP 5,534,183 bytes · SHA-256 bb44f5b153501c66c20f20756c93150a7e5b4fcaabde17d47340b22df3f13744 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

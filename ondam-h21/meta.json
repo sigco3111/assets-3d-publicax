@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 공영주차 사전 정산기",
+ "slug": "ondam-h21",
+ "zip": "ondam-h21.zip",
+ "file": "ondam-h21/ondam-h21.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/H21.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, H21)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,h21,차량과 교통,도로와 보행 공간,static,blender,ONDAM,H21,도로와,보행,공간,공영주차,사전,정산기",
+ "notes": "공공AX 모델링 시리즈(온담시) H21 · 차량과 교통/도로와 보행 공간 · BLEND + GLB · 8,133 tris · 애니메이션 0종 · ZIP 487,262 bytes · SHA-256 6f1b3cb3d764d8f595424685759d1c3b10bbfd4d19d9ea70989395c41db71c92 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

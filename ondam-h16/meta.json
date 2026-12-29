@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 도로 정보 전광판",
+ "slug": "ondam-h16",
+ "zip": "ondam-h16.zip",
+ "file": "ondam-h16/ondam-h16.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/H16.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, H16)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,h16,차량과 교통,도로와 보행 공간,animation,blender,ONDAM,H16,도로와,보행,공간,도로,정보,전광판",
+ "notes": "공공AX 모델링 시리즈(온담시) H16 · 차량과 교통/도로와 보행 공간 · BLEND + GLB · 14,420 tris · 애니메이션 1종 · ZIP 702,906 bytes · SHA-256 1d27df5e167cdb1eba5b3bf0fbb579c56530cc344715ef014ec52b41f92d3e6a · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

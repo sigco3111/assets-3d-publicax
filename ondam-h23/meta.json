@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 원형 지하 점검구",
+ "slug": "ondam-h23",
+ "zip": "ondam-h23.zip",
+ "file": "ondam-h23/ondam-h23.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/H23.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, H23)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,h23,차량과 교통,도로와 보행 공간,animation,blender,ONDAM,H23,도로와,보행,공간,원형,지하,점검구",
+ "notes": "공공AX 모델링 시리즈(온담시) H23 · 차량과 교통/도로와 보행 공간 · BLEND + GLB · 12,045 tris · 애니메이션 1종 · ZIP 633,021 bytes · SHA-256 7abc8f3068b8db490ba113a2cee0cc851276442f58253d42bd633ee7a2e49128 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

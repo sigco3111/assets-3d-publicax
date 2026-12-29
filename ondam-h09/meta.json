@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 가로수 보호판 보도",
+ "slug": "ondam-h09",
+ "zip": "ondam-h09.zip",
+ "file": "ondam-h09/ondam-h09.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/H09.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, H09)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,h09,차량과 교통,도로와 보행 공간,static,blender,ONDAM,H09,도로와,보행,공간,가로수,보호판,보도",
+ "notes": "공공AX 모델링 시리즈(온담시) H09 · 차량과 교통/도로와 보행 공간 · BLEND + GLB · 7,148 tris · 애니메이션 0종 · ZIP 412,961 bytes · SHA-256 1d737b827cde7c124120755197bc85989b236829bd3e5d866649f335ceb8e618 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

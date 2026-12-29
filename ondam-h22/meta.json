@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 주차장 진입도로",
+ "slug": "ondam-h22",
+ "zip": "ondam-h22.zip",
+ "file": "ondam-h22/ondam-h22.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/H22.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, H22)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,h22,차량과 교통,도로와 보행 공간,static,blender,ONDAM,H22,도로와,보행,공간,주차장,진입도로,직선",
+ "notes": "공공AX 모델링 시리즈(온담시) H22 · 차량과 교통/도로와 보행 공간 · BLEND + GLB · 37,604 tris · 애니메이션 0종 · ZIP 1,461,641 bytes · SHA-256 9ccb7ae9668cfbce0f26231e9ae47306caa936e6488077872e665af62c6fbcf6 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

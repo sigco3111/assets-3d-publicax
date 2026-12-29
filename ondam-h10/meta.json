@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 통학로 감속 구간",
+ "slug": "ondam-h10",
+ "zip": "ondam-h10.zip",
+ "file": "ondam-h10/ondam-h10.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/H10.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, H10)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,h10,차량과 교통,도로와 보행 공간,static,blender,ONDAM,H10,도로와,보행,공간,통학로,감속,구간",
+ "notes": "공공AX 모델링 시리즈(온담시) H10 · 차량과 교통/도로와 보행 공간 · BLEND + GLB · 46,120 tris · 애니메이션 0종 · ZIP 1,693,101 bytes · SHA-256 38b540caa2246cb8450ae3c733ef362e4e24e0afee35216d6c858833dbdc0c23 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

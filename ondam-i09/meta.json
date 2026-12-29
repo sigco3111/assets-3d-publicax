@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 이끼 낀 조경석 군집",
+ "slug": "ondam-i09",
+ "zip": "ondam-i09.zip",
+ "file": "ondam-i09/ondam-i09.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/I09.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, I09)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,i09,자연과 동물,공원과 수변 휴식 공간,static,blender,ONDAM,I09,공원과,수변,휴식,공간,이끼,조경석",
+ "notes": "공공AX 모델링 시리즈(온담시) I09 · 자연과 동물/공원과 수변 휴식 공간 · BLEND + GLB · 22,808 tris · 애니메이션 0종 · ZIP 1,700,390 bytes · SHA-256 137da5ef53806be53df584200a750ebb7ff3252a0f36748a6fc4c58bee260495 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 자연"
+}

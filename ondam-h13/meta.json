@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 차량용 3색 신호기",
+ "slug": "ondam-h13",
+ "zip": "ondam-h13.zip",
+ "file": "ondam-h13/ondam-h13.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/H13.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, H13)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,h13,차량과 교통,도로와 보행 공간,animation,blender,ONDAM,H13,도로와,보행,공간,차량용,3색,신호기",
+ "notes": "공공AX 모델링 시리즈(온담시) H13 · 차량과 교통/도로와 보행 공간 · BLEND + GLB · 14,107 tris · 애니메이션 1종 · ZIP 592,183 bytes · SHA-256 0d4427cd8f0a8cdaabfbf3e7098038a87bb83869fbd02540cd98c96e6945c04a · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

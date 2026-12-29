@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 반려동물 산책 급수대",
+ "slug": "ondam-i16",
+ "zip": "ondam-i16.zip",
+ "file": "ondam-i16/ondam-i16.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/I16.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, I16)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,i16,공공시설,공원과 수변 휴식 공간,animation,blender,ONDAM,I16,공원과,수변,휴식,공간,반려동물,산책",
+ "notes": "공공AX 모델링 시리즈(온담시) I16 · 공공시설/공원과 수변 휴식 공간 · BLEND + GLB · 10,324 tris · 애니메이션 1종 · ZIP 540,760 bytes · SHA-256 75794e951130d04c57609b175c2f2ba9e460fef03b230f2b514e8fee340c142e · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}
