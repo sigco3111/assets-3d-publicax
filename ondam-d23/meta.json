@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 팔꿈치 목발 한 쌍",
+ "slug": "ondam-d23",
+ "zip": "ondam-d23.zip",
+ "file": "ondam-d23/ondam-d23.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/D23.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, D23)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,d23,공공시설,보건소와 재활실,static,blender,ONDAM,D23,보건소와,재활실,팔꿈치,목발,재활,복지",
+ "notes": "공공AX 모델링 시리즈(온담시) D23 · 공공시설/보건소와 재활실 · BLEND + GLB · 5,680 tris · 애니메이션 0종 · ZIP 395,431 bytes · SHA-256 ce7f3dfe03683a1e8daeb485297c7cb6b254d70c6a89d41fba5b95a75e6409bd · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

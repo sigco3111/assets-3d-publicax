@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 정류장 온열 벤치",
+ "slug": "ondam-f04",
+ "zip": "ondam-f04.zip",
+ "file": "ondam-f04/ondam-f04.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/F04.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, F04)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,f04,차량과 교통,대중교통 시설,static,blender,ONDAM,F04,대중교통,시설,정류장,온열,벤치",
+ "notes": "공공AX 모델링 시리즈(온담시) F04 · 차량과 교통/대중교통 시설 · BLEND + GLB · 11,226 tris · 애니메이션 0종 · ZIP 546,282 bytes · SHA-256 f8d46bd2181f6f1fde6ab1c510f7062feb83e3ecb920c0897387f4fb22fa15fe · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

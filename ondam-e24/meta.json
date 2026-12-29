@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 바구니형 전동 스쿠터",
+ "slug": "ondam-e24",
+ "zip": "ondam-e24.zip",
+ "file": "ondam-e24/ondam-e24.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/E24.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, E24)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,e24,공공시설,공공 편의시설,animation,blender,ONDAM,E24,공공,편의시설,바구니형,전동,스쿠터,교통약자",
+ "notes": "공공AX 모델링 시리즈(온담시) E24 · 공공시설/공공 편의시설 · BLEND + GLB · 36,088 tris · 애니메이션 1종 · ZIP 1,606,299 bytes · SHA-256 1bae316c4dd2e9cdf4bfc20e50c4a303166f95f51775c216fdc15453c9341b92 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

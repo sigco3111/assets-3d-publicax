@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 양면 버스 노선도",
+ "slug": "ondam-f05",
+ "zip": "ondam-f05.zip",
+ "file": "ondam-f05/ondam-f05.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/F05.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, F05)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,f05,차량과 교통,대중교통 시설,static,blender,ONDAM,F05,대중교통,시설,양면,버스,노선도,버스노선도",
+ "notes": "공공AX 모델링 시리즈(온담시) F05 · 차량과 교통/대중교통 시설 · BLEND + GLB · 19,219 tris · 애니메이션 0종 · ZIP 986,496 bytes · SHA-256 ad170860db10027c2034380fd332f255700420eeb80a5aa5e7fa5e1c733a8ea5 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 도시철도 일반 개찰구",
+ "slug": "ondam-f07",
+ "zip": "ondam-f07.zip",
+ "file": "ondam-f07/ondam-f07.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/F07.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, F07)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,f07,차량과 교통,대중교통 시설,animation,blender,ONDAM,F07,대중교통,시설,도시철도,일반,개찰구,지하철",
+ "notes": "공공AX 모델링 시리즈(온담시) F07 · 차량과 교통/대중교통 시설 · BLEND + GLB · 24,784 tris · 애니메이션 1종 · ZIP 998,966 bytes · SHA-256 7ec363a85b767f14fcc579b26e6e0d9faf47fc072fdd90d22b57568fb03b78ca · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

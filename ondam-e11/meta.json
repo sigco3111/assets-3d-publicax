@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 유아용 벽걸이 의자",
+ "slug": "ondam-e11",
+ "zip": "ondam-e11.zip",
+ "file": "ondam-e11/ondam-e11.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/E11.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, E11)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,e11,공공시설,공공 편의시설,animation,blender,ONDAM,E11,공공,편의시설,유아용,벽걸이,의자,육아",
+ "notes": "공공AX 모델링 시리즈(온담시) E11 · 공공시설/공공 편의시설 · BLEND + GLB · 8,176 tris · 애니메이션 1종 · ZIP 439,273 bytes · SHA-256 e602233ded8a6b0003d3fe905bd562efdc335b83bb95da3ee16fdcd7c3c4b259 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

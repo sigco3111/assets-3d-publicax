@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 교통카드 충전 발매기",
+ "slug": "ondam-f06",
+ "zip": "ondam-f06.zip",
+ "file": "ondam-f06/ondam-f06.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/F06.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, F06)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,f06,차량과 교통,대중교통 시설,animation,blender,ONDAM,F06,대중교통,시설,교통카드,충전,발매기,철도",
+ "notes": "공공AX 모델링 시리즈(온담시) F06 · 차량과 교통/대중교통 시설 · BLEND + GLB · 18,708 tris · 애니메이션 1종 · ZIP 886,747 bytes · SHA-256 8e2d55e898be93778b6debe4a0dda5c317833b5ec965aab325a7fb5799359e39 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 온담 도시철도 노선도",
+ "slug": "ondam-f12",
+ "zip": "ondam-f12.zip",
+ "file": "ondam-f12/ondam-f12.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/F12.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, F12)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,f12,차량과 교통,대중교통 시설,static,blender,ONDAM,F12,대중교통,시설,온담,도시철도,노선도,지하철",
+ "notes": "공공AX 모델링 시리즈(온담시) F12 · 차량과 교통/대중교통 시설 · BLEND + GLB · 13,537 tris · 애니메이션 0종 · ZIP 751,016 bytes · SHA-256 7955f559ebfdbd4ae0d99035e8515c2c816130515f3e9c7d30da1008e912f175 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 저상 수직형 리프트",
+ "slug": "ondam-e18",
+ "zip": "ondam-e18.zip",
+ "file": "ondam-e18/ondam-e18.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/E18.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, E18)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,e18,공공시설,공공 편의시설,animation,blender,ONDAM,E18,공공,편의시설,저상,수직형,리프트,휠체어",
+ "notes": "공공AX 모델링 시리즈(온담시) E18 · 공공시설/공공 편의시설 · BLEND + GLB · 12,736 tris · 애니메이션 1종 · ZIP 608,749 bytes · SHA-256 4cde155b976e8e624ad8f090c5786bfe9cd32389cd8ae579b70ba97e0b952825 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

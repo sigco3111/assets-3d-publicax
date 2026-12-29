@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 지팡이 대여 거치대",
+ "slug": "ondam-e21",
+ "zip": "ondam-e21.zip",
+ "file": "ondam-e21/ondam-e21.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/E21.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, E21)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,e21,공공시설,공공 편의시설,static,blender,ONDAM,E21,공공,편의시설,지팡이,대여,거치대,복지",
+ "notes": "공공AX 모델링 시리즈(온담시) E21 · 공공시설/공공 편의시설 · BLEND + GLB · 9,658 tris · 애니메이션 0종 · ZIP 556,666 bytes · SHA-256 b4da9b50f17796d84ff21294743d1c304ac2bbf2638f9b9c652f0e9ac5e5d6d4 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

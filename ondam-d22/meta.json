@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 바퀴형 보행 보조차",
+ "slug": "ondam-d22",
+ "zip": "ondam-d22.zip",
+ "file": "ondam-d22/ondam-d22.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/D22.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, D22)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,d22,공공시설,보건소와 재활실,animation,blender,ONDAM,D22,보건소와,재활실,바퀴형,보행,보조차,재활",
+ "notes": "공공AX 모델링 시리즈(온담시) D22 · 공공시설/보건소와 재활실 · BLEND + GLB · 11,200 tris · 애니메이션 1종 · ZIP 600,949 bytes · SHA-256 7934acb72c0b011f112cf23e4da49abee631a0343ff64d70044646246971d707 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 태양광 버스 승강장",
+ "slug": "ondam-f03",
+ "zip": "ondam-f03.zip",
+ "file": "ondam-f03/ondam-f03.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/F03.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, F03)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,f03,차량과 교통,대중교통 시설,static,blender,ONDAM,F03,대중교통,시설,태양광,버스,승강장",
+ "notes": "공공AX 모델링 시리즈(온담시) F03 · 차량과 교통/대중교통 시설 · BLEND + GLB · 23,547 tris · 애니메이션 0종 · ZIP 1,014,766 bytes · SHA-256 79080a723e61230def071e6a2f79af686cd28adc85c764ab887bce8124a4ef49 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

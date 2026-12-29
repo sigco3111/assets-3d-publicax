@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 수유실 휴게 부스",
+ "slug": "ondam-e12",
+ "zip": "ondam-e12.zip",
+ "file": "ondam-e12/ondam-e12.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/E12.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, E12)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,e12,공공시설,공공 편의시설,static,blender,ONDAM,E12,공공,편의시설,수유실,휴게,부스",
+ "notes": "공공AX 모델링 시리즈(온담시) E12 · 공공시설/공공 편의시설 · BLEND + GLB · 27,069 tris · 애니메이션 0종 · ZIP 1,324,117 bytes · SHA-256 e0818fb735e1ecc6510a165cd4308c31d11ff26f908655136ca135f21d7a0f0e · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

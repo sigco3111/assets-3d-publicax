@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 화장실 방향 안내판",
+ "slug": "ondam-e01",
+ "zip": "ondam-e01.zip",
+ "file": "ondam-e01/ondam-e01.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/E01.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, E01)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,e01,공공시설,공공 편의시설,static,blender,ONDAM,E01,공공,편의시설,화장실,방향,안내판",
+ "notes": "공공AX 모델링 시리즈(온담시) E01 · 공공시설/공공 편의시설 · BLEND + GLB · 11,300 tris · 애니메이션 0종 · ZIP 591,296 bytes · SHA-256 c1bf8198cdfe62f1be05c248a058d8ba68e6dcb534e1bc79e29c48b7c7b301d8 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

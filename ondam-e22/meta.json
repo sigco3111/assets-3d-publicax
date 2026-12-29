@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 높이 조절 안내 단말",
+ "slug": "ondam-e22",
+ "zip": "ondam-e22.zip",
+ "file": "ondam-e22/ondam-e22.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/E22.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, E22)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,e22,공공시설,공공 편의시설,animation,blender,ONDAM,E22,공공,편의시설,높이,조절,안내,단말",
+ "notes": "공공AX 모델링 시리즈(온담시) E22 · 공공시설/공공 편의시설 · BLEND + GLB · 11,812 tris · 애니메이션 1종 · ZIP 645,211 bytes · SHA-256 aeda081b55ea466a5ed78e9a9e887aa0c1af1963fad8a80155b05c3c4c3dd373 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

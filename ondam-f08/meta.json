@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 교통약자용 넓은 개찰구",
+ "slug": "ondam-f08",
+ "zip": "ondam-f08.zip",
+ "file": "ondam-f08/ondam-f08.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/F08.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, F08)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,f08,차량과 교통,대중교통 시설,animation,blender,ONDAM,F08,대중교통,시설,교통약자용,넓은,개찰구,역무",
+ "notes": "공공AX 모델링 시리즈(온담시) F08 · 차량과 교통/대중교통 시설 · BLEND + GLB · 26,464 tris · 애니메이션 1종 · ZIP 1,079,881 bytes · SHA-256 cdfc81fe00f7cd317b6a74b52aadc38211e6176b2bdd2797060e29aa58c8d103 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

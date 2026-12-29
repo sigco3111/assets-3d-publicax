@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 접이식 기저귀 교환대",
+ "slug": "ondam-e10",
+ "zip": "ondam-e10.zip",
+ "file": "ondam-e10/ondam-e10.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/E10.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, E10)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,e10,공공시설,공공 편의시설,animation,blender,ONDAM,E10,공공,편의시설,접이식,기저귀,교환대,수유실",
+ "notes": "공공AX 모델링 시리즈(온담시) E10 · 공공시설/공공 편의시설 · BLEND + GLB · 10,616 tris · 애니메이션 1종 · ZIP 542,452 bytes · SHA-256 a2ea4558127839f909f123bea5bf72c672723f1c31e27627ffe2bf700312db3b · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

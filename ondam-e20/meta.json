@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 음수대와 물병 충전대",
+ "slug": "ondam-e20",
+ "zip": "ondam-e20.zip",
+ "file": "ondam-e20/ondam-e20.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/E20.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, E20)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,e20,공공시설,공공 편의시설,static,blender,ONDAM,E20,공공,편의시설,음수대와,물병,충전대,급수",
+ "notes": "공공AX 모델링 시리즈(온담시) E20 · 공공시설/공공 편의시설 · BLEND + GLB · 12,691 tris · 애니메이션 0종 · ZIP 596,286 bytes · SHA-256 d3da62178c13c72f3c563564dd59e82c172b6ab849f96b1d6edf23e8ec2191f6 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

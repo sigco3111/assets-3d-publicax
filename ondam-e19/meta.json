@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 도움 요청 인터폰",
+ "slug": "ondam-e19",
+ "zip": "ondam-e19.zip",
+ "file": "ondam-e19/ondam-e19.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/E19.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, E19)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,e19,공공시설,공공 편의시설,static,blender,ONDAM,E19,공공,편의시설,도움,요청,인터폰,비상",
+ "notes": "공공AX 모델링 시리즈(온담시) E19 · 공공시설/공공 편의시설 · BLEND + GLB · 4,563 tris · 애니메이션 0종 · ZIP 306,004 bytes · SHA-256 a0c71ffa523f866742c918f861935ea08121fe1fd8f9f8d5f113948169c5c018 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

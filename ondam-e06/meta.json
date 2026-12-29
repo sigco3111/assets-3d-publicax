@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 소변기와 측면 칸막이",
+ "slug": "ondam-e06",
+ "zip": "ondam-e06.zip",
+ "file": "ondam-e06/ondam-e06.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/E06.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, E06)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,e06,공공시설,공공 편의시설,static,blender,ONDAM,E06,공공,편의시설,소변기와,측면,칸막이,공중화장실",
+ "notes": "공공AX 모델링 시리즈(온담시) E06 · 공공시설/공공 편의시설 · BLEND + GLB · 6,876 tris · 애니메이션 0종 · ZIP 356,270 bytes · SHA-256 4be239076deb65b61a6cdfc120efcf6619346bcc549d51afb24a8e4e683f07e7 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}
