@@ -1,0 +1,15 @@
+{
+ "name": "공공AX Tripo · 조합 F02-B01 얼굴 02 · 체형 01",
+ "slug": "tripo-106",
+ "zip": "tripo-106.zip",
+ "file": "release:tripo-v1/tripo-106.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.1.0/TRIPO-106.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, TRIPO-106)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,tripo,tripo-106,인물,얼굴과 체형,static,ai-generated,Tripo,Max,얼굴과,체형,female,character,model",
+ "notes": "AI 생성물(Tripo Max) · 공공AX 모델링 시리즈(Tripo Max) TRIPO-106 · 인물/얼굴과 체형 · GLB · 794,780 tris · 애니메이션 0종 · ZIP 12,362,147 bytes · SHA-256 ba9992f48da75bba2e702fe202d73fcaa3ccd45091967ae11b6664a7c3074a45 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 캐릭터"
+}
