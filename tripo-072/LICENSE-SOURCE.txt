@@ -1,0 +1,4 @@
+Source: https://obundh.github.io/public-ax-assets/
+Source file: https://github.com/obundh/public-ax-assets/releases/download/v1.1.0/TRIPO-072.zip
+License: CC-BY 4.0 (저장소 LICENSE.txt 및 README 확인, 2026-12-29)
+Note: ZIP 안에 배포자의 LICENSE.txt·README.txt 원본 포함. 표기 필요.
