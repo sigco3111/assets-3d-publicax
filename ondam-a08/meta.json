@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 서식 작성대",
+ "slug": "ondam-a08",
+ "zip": "ondam-a08.zip",
+ "file": "ondam-a08/ondam-a08.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/A08.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, A08)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,a08,가구와 소품,민원실,static,blender,ONDAM,A08,서식,작성대,서류,문구,민원",
+ "notes": "공공AX 모델링 시리즈(온담시) A08 · 가구와 소품/민원실 · BLEND + GLB · 11,186 tris · 애니메이션 0종 · ZIP 615,292 bytes · SHA-256 08888aaca7d7825ed7266c30fd160d61d0481d271bcc7e4e86be43381151fa43 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

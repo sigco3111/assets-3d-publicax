@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 공용 벽시계",
+ "slug": "ondam-b12",
+ "zip": "ondam-b12.zip",
+ "file": "ondam-b12/ondam-b12.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/B12.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, B12)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,b12,가구와 소품,공공 인테리어,animation,blender,ONDAM,B12,공공,인테리어,공용,벽시계,시계,시간",
+ "notes": "공공AX 모델링 시리즈(온담시) B12 · 가구와 소품/공공 인테리어 · BLEND + GLB · 3,271 tris · 애니메이션 1종 · ZIP 282,994 bytes · SHA-256 4984e5e97ac41f30525372111c0a7b0b22f197d0cae411d4877ffc2f8908f323 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

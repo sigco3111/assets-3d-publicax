@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 창구 번호등",
+ "slug": "ondam-a04",
+ "zip": "ondam-a04.zip",
+ "file": "ondam-a04/ondam-a04.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/A04.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, A04)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,a04,공공시설,민원실,static,blender,ONDAM,A04,창구,번호등,안내,조명,순번표",
+ "notes": "공공AX 모델링 시리즈(온담시) A04 · 공공시설/민원실 · BLEND + GLB · 2,914 tris · 애니메이션 0종 · ZIP 238,243 bytes · SHA-256 eb04e5c5c872a58c34336c78976f757f13860266d0cda2d8434e3acf1220d5a3 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

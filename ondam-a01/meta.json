@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 무인민원발급기",
+ "slug": "ondam-a01",
+ "zip": "ondam-a01.zip",
+ "file": "ondam-a01/ondam-a01.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/A01.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, A01)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,a01,공공시설,민원실,animation,blender,ONDAM,A01,무인민원발급기,주민센터,행정,복지,디지털",
+ "notes": "공공AX 모델링 시리즈(온담시) A01 · 공공시설/민원실 · BLEND + GLB · 18,322 tris · 애니메이션 1종 · ZIP 968,234 bytes · SHA-256 0d0176706b911bf3b87d48f130e357d4d8af277a86732396a4364944af2b7ae6 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

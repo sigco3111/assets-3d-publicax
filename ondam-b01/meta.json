@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 테라조 바닥 모듈",
+ "slug": "ondam-b01",
+ "zip": "ondam-b01.zip",
+ "file": "ondam-b01/ondam-b01.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/B01.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, B01)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,b01,건물,공공 인테리어,static,blender,ONDAM,B01,공공,인테리어,테라조,바닥,모듈,바닥재",
+ "notes": "공공AX 모델링 시리즈(온담시) B01 · 건물/공공 인테리어 · BLEND + GLB · 2,616 tris · 애니메이션 0종 · ZIP 202,621 bytes · SHA-256 efc531e385196463555bc19b21343e8d52e8560d93180a39c0f3bf2db800822e · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 건물"
+}

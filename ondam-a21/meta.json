@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 방문객 상담 의자",
+ "slug": "ondam-a21",
+ "zip": "ondam-a21.zip",
+ "file": "ondam-a21/ondam-a21.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/A21.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, A21)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,a21,가구와 소품,민원실,static,blender,ONDAM,A21,방문객,상담,의자,회의실,등받이",
+ "notes": "공공AX 모델링 시리즈(온담시) A21 · 가구와 소품/민원실 · BLEND + GLB · 9,765 tris · 애니메이션 0종 · ZIP 527,163 bytes · SHA-256 74817d92a42236ab2b4d81068034f5472c73edae94fd751544948a97a0e894e5 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

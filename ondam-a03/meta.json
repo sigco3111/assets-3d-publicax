@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 민원 순번 안내판",
+ "slug": "ondam-a03",
+ "zip": "ondam-a03.zip",
+ "file": "ondam-a03/ondam-a03.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/A03.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, A03)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,a03,공공시설,민원실,static,blender,ONDAM,A03,민원,순번,안내판,디지털,사이니지",
+ "notes": "공공AX 모델링 시리즈(온담시) A03 · 공공시설/민원실 · BLEND + GLB · 5,484 tris · 애니메이션 0종 · ZIP 387,936 bytes · SHA-256 a4868fbe6e0a1d94bbf4050d6f88a9d9e621973db400f7fd2ca090819393ea80 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

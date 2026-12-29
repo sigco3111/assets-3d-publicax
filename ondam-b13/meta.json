@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 세로 벽등",
+ "slug": "ondam-b13",
+ "zip": "ondam-b13.zip",
+ "file": "ondam-b13/ondam-b13.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/B13.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, B13)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,b13,가구와 소품,공공 인테리어,static,blender,ONDAM,B13,공공,인테리어,세로,벽등,복도,실내조명",
+ "notes": "공공AX 모델링 시리즈(온담시) B13 · 가구와 소품/공공 인테리어 · BLEND + GLB · 2,220 tris · 애니메이션 0종 · ZIP 190,877 bytes · SHA-256 1812498b6f4663aae0eaa16bd60206e49f2b5b6b65c673578894dde1cf4cd51a · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

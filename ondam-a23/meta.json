@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 전자 서명 단말기",
+ "slug": "ondam-a23",
+ "zip": "ondam-a23.zip",
+ "file": "ondam-a23/ondam-a23.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/A23.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, A23)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,a23,공공시설,민원실,static,blender,ONDAM,A23,전자,서명,단말기,민원서류",
+ "notes": "공공AX 모델링 시리즈(온담시) A23 · 공공시설/민원실 · BLEND + GLB · 4,547 tris · 애니메이션 0종 · ZIP 342,742 bytes · SHA-256 661721f8cf6f7719b045e75650146cb0c6244d080cb311c121ea5a10359c0463 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

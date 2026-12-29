@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 전자 독서 확대기",
+ "slug": "ondam-a13",
+ "zip": "ondam-a13.zip",
+ "file": "ondam-a13/ondam-a13.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/A13.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, A13)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,a13,공공시설,민원실,animation,blender,ONDAM,A13,전자,독서,확대기,접근성,편의",
+ "notes": "공공AX 모델링 시리즈(온담시) A13 · 공공시설/민원실 · BLEND + GLB · 5,517 tris · 애니메이션 1종 · ZIP 344,070 bytes · SHA-256 247007b62871bf768dec49b1edda66508f09fd175d271c19024264699ea7fa12 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

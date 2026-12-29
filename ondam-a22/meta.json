@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 회전 업무 의자",
+ "slug": "ondam-a22",
+ "zip": "ondam-a22.zip",
+ "file": "ondam-a22/ondam-a22.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/A22.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, A22)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,a22,가구와 소품,민원실,animation,blender,ONDAM,A22,회전,업무,의자,직원,사무용",
+ "notes": "공공AX 모델링 시리즈(온담시) A22 · 가구와 소품/민원실 · BLEND + GLB · 24,004 tris · 애니메이션 1종 · ZIP 1,164,686 bytes · SHA-256 f27ce7f3b81247b9e5641ee821d0afe61c34067e2a094436117fcb63a4c99075 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

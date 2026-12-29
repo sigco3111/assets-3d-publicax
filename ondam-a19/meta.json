@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 이동식 상담 칸막이",
+ "slug": "ondam-a19",
+ "zip": "ondam-a19.zip",
+ "file": "ondam-a19/ondam-a19.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/A19.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, A19)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,a19,공공시설,민원실,animation,blender,ONDAM,A19,이동식,상담,칸막이,복지,상담실",
+ "notes": "공공AX 모델링 시리즈(온담시) A19 · 공공시설/민원실 · BLEND + GLB · 9,548 tris · 애니메이션 1종 · ZIP 492,559 bytes · SHA-256 ede766e5434dac75ab6af5ca214b2fbdad43181f50090638e8d4405f9af2bf9c · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

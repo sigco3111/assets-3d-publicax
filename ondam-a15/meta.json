@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 시정 소식지 거치대",
+ "slug": "ondam-a15",
+ "zip": "ondam-a15.zip",
+ "file": "ondam-a15/ondam-a15.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/A15.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, A15)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,a15,공공시설,민원실,static,blender,ONDAM,A15,시정,소식지,거치대,브로슈어,잡지",
+ "notes": "공공AX 모델링 시리즈(온담시) A15 · 공공시설/민원실 · BLEND + GLB · 8,686 tris · 애니메이션 0종 · ZIP 547,708 bytes · SHA-256 de0ad658c88aae671a4b7dbcbdbc6d9526c7ef2d09f1b36012a6b61e95d60a2b · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

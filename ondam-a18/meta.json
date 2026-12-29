@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 청사 층별 안내탑",
+ "slug": "ondam-a18",
+ "zip": "ondam-a18.zip",
+ "file": "ondam-a18/ondam-a18.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/A18.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, A18)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,a18,공공시설,민원실,static,blender,ONDAM,A18,청사,층별,안내탑,길찾기,안내",
+ "notes": "공공AX 모델링 시리즈(온담시) A18 · 공공시설/민원실 · BLEND + GLB · 7,688 tris · 애니메이션 0종 · ZIP 501,389 bytes · SHA-256 37e0558ca8765370eb0d18a4675a81b0f73f9fc6b88486183f2331685d43ef9c · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

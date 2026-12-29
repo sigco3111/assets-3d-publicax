@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 종합 안내 데스크",
+ "slug": "ondam-a05",
+ "zip": "ondam-a05.zip",
+ "file": "ondam-a05/ondam-a05.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/A05.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, A05)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,a05,가구와 소품,민원실,static,blender,ONDAM,A05,종합,안내,데스크,인포메이션,접수",
+ "notes": "공공AX 모델링 시리즈(온담시) A05 · 가구와 소품/민원실 · BLEND + GLB · 10,540 tris · 애니메이션 0종 · ZIP 571,011 bytes · SHA-256 e65a7ffeebd911612c5080eaa3bbf0e42638e17a8c7f9e96d58b3f27f5aedd4f · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 출입구 환영 매트",
+ "slug": "ondam-b14",
+ "zip": "ondam-b14.zip",
+ "file": "ondam-b14/ondam-b14.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/B14.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, B14)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,b14,가구와 소품,공공 인테리어,static,blender,ONDAM,B14,공공,인테리어,출입구,환영,매트",
+ "notes": "공공AX 모델링 시리즈(온담시) B14 · 가구와 소품/공공 인테리어 · BLEND + GLB · 2,074 tris · 애니메이션 0종 · ZIP 201,241 bytes · SHA-256 54e979e6931ac4e720383c16576e887c0c59665fb1b6607fc4bfc76d0b7833e4 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

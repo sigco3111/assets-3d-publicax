@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 방문자용 민원 PC",
+ "slug": "ondam-a14",
+ "zip": "ondam-a14.zip",
+ "file": "ondam-a14/ondam-a14.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/A14.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, A14)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,a14,공공시설,민원실,static,blender,ONDAM,A14,방문자용,민원,PC,검색,정보화",
+ "notes": "공공AX 모델링 시리즈(온담시) A14 · 공공시설/민원실 · BLEND + GLB · 14,974 tris · 애니메이션 0종 · ZIP 669,705 bytes · SHA-256 90b91bd4b90046b0920c79faf564b0505aea384e60c9d73d1d38b80f749f9959 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}
