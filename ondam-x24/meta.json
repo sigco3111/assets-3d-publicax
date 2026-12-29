@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 부챗살 창과 두 짝 회의장 출입문",
+ "slug": "ondam-x24",
+ "zip": "ondam-x24.zip",
+ "file": "release:ondam-v1/ondam-x24.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/X24.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, X24)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,x24,건물,시의회와 주민 공청회,animation,blender,ONDAM,X24,시의회와,주민,공청회,부챗살,창과,회의장",
+ "notes": "공공AX 모델링 시리즈(온담시) X24 · 건물/시의회와 주민 공청회 · BLEND + GLB · 76,286 tris · 애니메이션 1종 · ZIP 3,038,915 bytes · SHA-256 e24b2a3022470ce56b544066484d77499a114455cdd7316e0c2fe512d36f2ecd · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 건물"
+}

@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 도시와 공원 풍경을 새긴 접이식 행사 배경",
+ "slug": "ondam-x23",
+ "zip": "ondam-x23.zip",
+ "file": "release:ondam-v1/ondam-x23.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/X23.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, X23)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,x23,가구와 소품,시의회와 주민 공청회,animation,blender,ONDAM,X23,시의회와,주민,공청회,도시와,공원,풍경을",
+ "notes": "공공AX 모델링 시리즈(온담시) X23 · 가구와 소품/시의회와 주민 공청회 · BLEND + GLB · 43,111 tris · 애니메이션 1종 · ZIP 2,181,957 bytes · SHA-256 fdc68a966d0b32f11c90e1333866ece65cf6a5c300871c9375f20f4f55d9e695 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

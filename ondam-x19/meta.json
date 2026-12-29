@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 화면 전환 레버와 4채널 중계 스위처",
+ "slug": "ondam-x19",
+ "zip": "ondam-x19.zip",
+ "file": "release:ondam-v1/ondam-x19.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/X19.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, X19)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,x19,가구와 소품,시의회와 주민 공청회,animation,blender,ONDAM,X19,시의회와,주민,공청회,화면,전환,레버와",
+ "notes": "공공AX 모델링 시리즈(온담시) X19 · 가구와 소품/시의회와 주민 공청회 · BLEND + GLB · 66,948 tris · 애니메이션 1종 · ZIP 2,699,161 bytes · SHA-256 20ca43fa12c2f94b7c612fd082936a4fc5488f4c00c0f98b4ad608c3c6e48372 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

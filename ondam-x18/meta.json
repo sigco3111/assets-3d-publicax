@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 접이식 차광판이 달린 방송 조명",
+ "slug": "ondam-x18",
+ "zip": "ondam-x18.zip",
+ "file": "release:ondam-v1/ondam-x18.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/X18.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, X18)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,x18,가구와 소품,시의회와 주민 공청회,animation,blender,ONDAM,X18,시의회와,주민,공청회,접이식,차광판이,달린",
+ "notes": "공공AX 모델링 시리즈(온담시) X18 · 가구와 소품/시의회와 주민 공청회 · BLEND + GLB · 22,019 tris · 애니메이션 1종 · ZIP 1,004,163 bytes · SHA-256 9d92ad8008a6bed2f2381afe4988e4d6495a1d1a32354e8ed00c4aba0fe06990 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

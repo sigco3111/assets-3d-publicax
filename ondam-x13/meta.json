@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 수납식 필기판이 달린 방청석",
+ "slug": "ondam-x13",
+ "zip": "ondam-x13.zip",
+ "file": "release:ondam-v1/ondam-x13.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/X13.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, X13)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,x13,가구와 소품,시의회와 주민 공청회,animation,blender,ONDAM,X13,시의회와,주민,공청회,수납식,필기판이,달린",
+ "notes": "공공AX 모델링 시리즈(온담시) X13 · 가구와 소품/시의회와 주민 공청회 · BLEND + GLB · 20,726 tris · 애니메이션 1종 · ZIP 900,786 bytes · SHA-256 77353da6706196ff19d8df2d4bc7841c5a43c370a2e7c07793df1f8c854fa179 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

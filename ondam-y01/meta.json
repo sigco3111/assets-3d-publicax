@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 두 사람이 머무는 실내 가족 텐트",
+ "slug": "ondam-y01",
+ "zip": "ondam-y01.zip",
+ "file": "release:ondam-v1/ondam-y01.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Y01.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Y01)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,y01,가구와 소품,임시 생활시설과 구호 물품,animation,blender,ONDAM,Y01,임시,생활시설과,구호,물품,사람이,머무는",
+ "notes": "공공AX 모델링 시리즈(온담시) Y01 · 가구와 소품/임시 생활시설과 구호 물품 · BLEND + GLB · 77,748 tris · 애니메이션 1종 · ZIP 3,563,586 bytes · SHA-256 df40db9f19e6b4bb40a51973d44400980261757aa08a4b028abc0eda0d5b38d4 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

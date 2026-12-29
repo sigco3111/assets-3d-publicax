@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 쌍마이크 의장석과 회의 제어반",
+ "slug": "ondam-x07",
+ "zip": "ondam-x07.zip",
+ "file": "release:ondam-v1/ondam-x07.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/X07.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, X07)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,x07,가구와 소품,시의회와 주민 공청회,animation,blender,ONDAM,X07,시의회와,주민,공청회,쌍마이크,의장석과,회의",
+ "notes": "공공AX 모델링 시리즈(온담시) X07 · 가구와 소품/시의회와 주민 공청회 · BLEND + GLB · 82,919 tris · 애니메이션 1종 · ZIP 3,577,577 bytes · SHA-256 f9ab5a1aa6edde5690477cf4eed378de757f693fa903e14d363d7fbdb5596c1d · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

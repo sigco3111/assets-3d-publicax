@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 양쪽을 펼치는 이동 접수대",
+ "slug": "ondam-y09",
+ "zip": "ondam-y09.zip",
+ "file": "release:ondam-v1/ondam-y09.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Y09.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Y09)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,y09,가구와 소품,임시 생활시설과 구호 물품,animation,blender,ONDAM,Y09,임시,생활시설과,구호,물품,양쪽을,펼치는",
+ "notes": "공공AX 모델링 시리즈(온담시) Y09 · 가구와 소품/임시 생활시설과 구호 물품 · BLEND + GLB · 43,616 tris · 애니메이션 1종 · ZIP 1,829,709 bytes · SHA-256 84c8f8d57cbb8b3e7bfd10f9c71c448be3019f1fbe26a02f17b628c8b4ee1f71 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

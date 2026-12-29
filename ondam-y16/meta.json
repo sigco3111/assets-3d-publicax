@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 세탁과 건조를 겹쳐 놓은 두 단 세탁기",
+ "slug": "ondam-y16",
+ "zip": "ondam-y16.zip",
+ "file": "release:ondam-v1/ondam-y16.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Y16.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Y16)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,y16,가구와 소품,임시 생활시설과 구호 물품,animation,blender,ONDAM,Y16,임시,생활시설과,구호,물품,세탁과,건조를",
+ "notes": "공공AX 모델링 시리즈(온담시) Y16 · 가구와 소품/임시 생활시설과 구호 물품 · BLEND + GLB · 59,726 tris · 애니메이션 1종 · ZIP 2,354,985 bytes · SHA-256 67f06bfd752ed334257d11c338ca78f63070b0a0e6023bc83a7f245d0d93bff4 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

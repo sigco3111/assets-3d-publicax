@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 회의록 속기석과 녹음 장비",
+ "slug": "ondam-x12",
+ "zip": "ondam-x12.zip",
+ "file": "release:ondam-v1/ondam-x12.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/X12.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, X12)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,x12,가구와 소품,시의회와 주민 공청회,animation,blender,ONDAM,X12,시의회와,주민,공청회,회의록,속기석과,녹음",
+ "notes": "공공AX 모델링 시리즈(온담시) X12 · 가구와 소품/시의회와 주민 공청회 · BLEND + GLB · 45,717 tris · 애니메이션 1종 · ZIP 1,904,011 bytes · SHA-256 7e6bba127ac637c9d6ba9c1df4adaa6202c990bac38f1a8cf4c30ab558138608 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

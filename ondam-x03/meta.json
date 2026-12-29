@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 발언 마이크와 전자 표결 단말기",
+ "slug": "ondam-x03",
+ "zip": "ondam-x03.zip",
+ "file": "release:ondam-v1/ondam-x03.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/X03.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, X03)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,x03,가구와 소품,시의회와 주민 공청회,animation,blender,ONDAM,X03,시의회와,주민,공청회,발언,마이크와,전자",
+ "notes": "공공AX 모델링 시리즈(온담시) X03 · 가구와 소품/시의회와 주민 공청회 · BLEND + GLB · 15,520 tris · 애니메이션 1종 · ZIP 793,018 bytes · SHA-256 500d92e4c9282bb666a9e8e4ffc61d062ba1b416a32e176cc9b2119c377a8f3b · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

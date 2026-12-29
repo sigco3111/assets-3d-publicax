@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 양면 의전 깃발과 황동 받침",
+ "slug": "ondam-x11",
+ "zip": "ondam-x11.zip",
+ "file": "release:ondam-v1/ondam-x11.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/X11.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, X11)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,x11,가구와 소품,시의회와 주민 공청회,animation,blender,ONDAM,X11,시의회와,주민,공청회,양면,의전,깃발과",
+ "notes": "공공AX 모델링 시리즈(온담시) X11 · 가구와 소품/시의회와 주민 공청회 · BLEND + GLB · 46,789 tris · 애니메이션 1종 · ZIP 2,870,998 bytes · SHA-256 d49b681cacf15ee5c8a6d410b85950796fd3b06d655dd8443ce5aaabbef1f540 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

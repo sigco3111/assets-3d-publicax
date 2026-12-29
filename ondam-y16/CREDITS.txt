@@ -1,0 +1,6 @@
+공공AX 온담시 · 세탁과 건조를 겹쳐 놓은 두 단 세탁기
+제작자: obundh (공공AX 모델링 시리즈, 온담시)
+출처: https://obundh.github.io/public-ax-assets/
+원본: https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Y16.zip
+라이선스: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+표기: 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Y16)

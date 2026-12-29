@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 누빔 등받이 회전 의자",
+ "slug": "ondam-x02",
+ "zip": "ondam-x02.zip",
+ "file": "release:ondam-v1/ondam-x02.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/X02.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, X02)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,x02,가구와 소품,시의회와 주민 공청회,animation,blender,ONDAM,X02,시의회와,주민,공청회,누빔,등받이,회전",
+ "notes": "공공AX 모델링 시리즈(온담시) X02 · 가구와 소품/시의회와 주민 공청회 · BLEND + GLB · 31,742 tris · 애니메이션 1종 · ZIP 1,463,640 bytes · SHA-256 02af87934907dd0a32485770a310f251230de4b6084df3ad9f281ef81ef0a55d · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

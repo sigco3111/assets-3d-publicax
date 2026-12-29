@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 열두 칸 통역 수신기 대여함",
+ "slug": "ondam-x16",
+ "zip": "ondam-x16.zip",
+ "file": "release:ondam-v1/ondam-x16.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/X16.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, X16)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,x16,가구와 소품,시의회와 주민 공청회,animation,blender,ONDAM,X16,시의회와,주민,공청회,열두,통역,수신기",
+ "notes": "공공AX 모델링 시리즈(온담시) X16 · 가구와 소품/시의회와 주민 공청회 · BLEND + GLB · 34,096 tris · 애니메이션 1종 · ZIP 1,452,274 bytes · SHA-256 7fd6197eaca60ffe02582469501f86140bad38c0a8727d55b1d44e9e154a90bb · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

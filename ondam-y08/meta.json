@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 잠금쇠를 돌려 여는 반려동물 이동장",
+ "slug": "ondam-y08",
+ "zip": "ondam-y08.zip",
+ "file": "release:ondam-v1/ondam-y08.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Y08.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Y08)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,y08,가구와 소품,임시 생활시설과 구호 물품,animation,blender,ONDAM,Y08,임시,생활시설과,구호,물품,잠금쇠를,돌려",
+ "notes": "공공AX 모델링 시리즈(온담시) Y08 · 가구와 소품/임시 생활시설과 구호 물품 · BLEND + GLB · 60,841 tris · 애니메이션 1종 · ZIP 2,304,184 bytes · SHA-256 920ed1c1db906c1146746c080e588bca9193c02f3286969a46d148ded6e01c6c · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

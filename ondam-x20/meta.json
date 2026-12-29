@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 무선 마이크 네 대와 이동식 중계 랙",
+ "slug": "ondam-x20",
+ "zip": "ondam-x20.zip",
+ "file": "release:ondam-v1/ondam-x20.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/X20.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, X20)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,x20,가구와 소품,시의회와 주민 공청회,animation,blender,ONDAM,X20,시의회와,주민,공청회,무선,마이크,대와",
+ "notes": "공공AX 모델링 시리즈(온담시) X20 · 가구와 소품/시의회와 주민 공청회 · BLEND + GLB · 58,037 tris · 애니메이션 1종 · ZIP 2,281,040 bytes · SHA-256 b22e50d8d0c3228bea67e908144c4a1c33d983ab9fbe6d7069ef1f57cefa4743 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}
