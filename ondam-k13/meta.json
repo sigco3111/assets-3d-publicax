@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 여울전통시장 아케이드",
+ "slug": "ondam-k13",
+ "zip": "ondam-k13.zip",
+ "file": "ondam-k13/ondam-k13.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/K13.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, K13)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,k13,건물,공공 건축과 생활 기반 시설,animation,blender,ONDAM,K13,공공,건축과,생활,기반,시설,여울전통시장",
+ "notes": "공공AX 모델링 시리즈(온담시) K13 · 건물/공공 건축과 생활 기반 시설 · BLEND + GLB · 178,512 tris · 애니메이션 1종 · ZIP 7,397,199 bytes · SHA-256 f20c4d203708e7a794a0efacb6603ec2584ad458c6ef541cf57bc7c77502a0bb · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 건물"
+}

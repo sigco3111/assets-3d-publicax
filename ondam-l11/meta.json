@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 높이뛰기 매트와 지주",
+ "slug": "ondam-l11",
+ "zip": "ondam-l11.zip",
+ "file": "release:ondam-v1/ondam-l11.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/L11.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, L11)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,l11,공공시설,생활체육과 학교 운동장,animation,blender,ONDAM,L11,생활체육과,학교,운동장,높이뛰기,매트와,지주",
+ "notes": "공공AX 모델링 시리즈(온담시) L11 · 공공시설/생활체육과 학교 운동장 · BLEND + GLB · 23,750 tris · 애니메이션 1종 · ZIP 1,136,932 bytes · SHA-256 b28f9928f50fdcca359b2045d32a981bc8f8bc770367978e9b13bc8252fcf456 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

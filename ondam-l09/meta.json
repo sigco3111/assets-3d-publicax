@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 육상 스타팅 블록",
+ "slug": "ondam-l09",
+ "zip": "ondam-l09.zip",
+ "file": "release:ondam-v1/ondam-l09.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/L09.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, L09)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,l09,공공시설,생활체육과 학교 운동장,animation,blender,ONDAM,L09,생활체육과,학교,운동장,육상,스타팅,블록",
+ "notes": "공공AX 모델링 시리즈(온담시) L09 · 공공시설/생활체육과 학교 운동장 · BLEND + GLB · 11,130 tris · 애니메이션 1종 · ZIP 581,963 bytes · SHA-256 0da719659f94e352187cd29b6045d498118644ecb818eb6d08f46b66a230416c · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

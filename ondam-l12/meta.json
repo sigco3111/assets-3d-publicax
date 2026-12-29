@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 운동공 보관 카트",
+ "slug": "ondam-l12",
+ "zip": "ondam-l12.zip",
+ "file": "release:ondam-v1/ondam-l12.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/L12.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, L12)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,l12,가구와 소품,생활체육과 학교 운동장,animation,blender,ONDAM,L12,생활체육과,학교,운동장,운동공,보관,카트",
+ "notes": "공공AX 모델링 시리즈(온담시) L12 · 가구와 소품/생활체육과 학교 운동장 · BLEND + GLB · 43,136 tris · 애니메이션 1종 · ZIP 2,773,332 bytes · SHA-256 4393d5e215b5598ff21b122f6dd2a1f7c36b9e56972957c2c1f6b3931fcbf21d · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

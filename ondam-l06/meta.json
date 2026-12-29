@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 배드민턴 코트 매트",
+ "slug": "ondam-l06",
+ "zip": "ondam-l06.zip",
+ "file": "release:ondam-v1/ondam-l06.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/L06.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, L06)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,l06,공공시설,생활체육과 학교 운동장,static,blender,ONDAM,L06,생활체육과,학교,운동장,배드민턴,코트,매트",
+ "notes": "공공AX 모델링 시리즈(온담시) L06 · 공공시설/생활체육과 학교 운동장 · BLEND + GLB · 3,824 tris · 애니메이션 0종 · ZIP 266,004 bytes · SHA-256 c9a7a73d3c5e144f7ecc2047d938f05ce71d36e62489f0ce4b7d244239b0c243 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

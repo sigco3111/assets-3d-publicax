@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 해솔 노인복지관",
+ "slug": "ondam-k14",
+ "zip": "ondam-k14.zip",
+ "file": "ondam-k14/ondam-k14.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/K14.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, K14)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,k14,건물,공공 건축과 생활 기반 시설,animation,blender,ONDAM,K14,공공,건축과,생활,기반,시설,해솔",
+ "notes": "공공AX 모델링 시리즈(온담시) K14 · 건물/공공 건축과 생활 기반 시설 · BLEND + GLB · 31,353 tris · 애니메이션 1종 · ZIP 1,713,906 bytes · SHA-256 3ed790d1b84f3b628aefe6badf41793e529c8d595a9c25e4c9e7abacb42d9f04 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 건물"
+}

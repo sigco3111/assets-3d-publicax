@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 32석 수납식 관람석",
+ "slug": "ondam-l13",
+ "zip": "ondam-l13.zip",
+ "file": "release:ondam-v1/ondam-l13.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/L13.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, L13)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,l13,공공시설,생활체육과 학교 운동장,animation,blender,ONDAM,L13,생활체육과,학교,운동장,32석,수납식,관람석",
+ "notes": "공공AX 모델링 시리즈(온담시) L13 · 공공시설/생활체육과 학교 운동장 · BLEND + GLB · 111,893 tris · 애니메이션 1종 · ZIP 4,034,407 bytes · SHA-256 74a8c023ac79a4fc41d00020f857473b0a47593878109bc54580d50bf2c56dfd · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

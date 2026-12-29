@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 해솔 작은 농구 코트",
+ "slug": "ondam-l02",
+ "zip": "ondam-l02.zip",
+ "file": "ondam-l02/ondam-l02.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/L02.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, L02)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,l02,공공시설,생활체육과 학교 운동장,static,blender,ONDAM,L02,생활체육과,학교,운동장,해솔,작은,농구",
+ "notes": "공공AX 모델링 시리즈(온담시) L02 · 공공시설/생활체육과 학교 운동장 · BLEND + GLB · 5,360 tris · 애니메이션 0종 · ZIP 360,072 bytes · SHA-256 b308f072e7a011dda74939b1c4156d314007cc6111503e0539c4d2d8e2cd4e40 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

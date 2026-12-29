@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 기계식 이동 점수판",
+ "slug": "ondam-l14",
+ "zip": "ondam-l14.zip",
+ "file": "release:ondam-v1/ondam-l14.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/L14.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, L14)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,l14,가구와 소품,생활체육과 학교 운동장,animation,blender,ONDAM,L14,생활체육과,학교,운동장,기계식,이동,점수판",
+ "notes": "공공AX 모델링 시리즈(온담시) L14 · 가구와 소품/생활체육과 학교 운동장 · BLEND + GLB · 24,859 tris · 애니메이션 1종 · ZIP 1,082,033 bytes · SHA-256 3f537d1649f66838eff69e90dde083f2bad71f34a52bbd83fd1cd1eaa2c9c7db · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

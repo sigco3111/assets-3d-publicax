@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 온담로 보행 육교",
+ "slug": "ondam-k19",
+ "zip": "ondam-k19.zip",
+ "file": "ondam-k19/ondam-k19.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/K19.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, K19)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,k19,차량과 교통,공공 건축과 생활 기반 시설,animation,blender,ONDAM,K19,공공,건축과,생활,기반,시설,온담로",
+ "notes": "공공AX 모델링 시리즈(온담시) K19 · 차량과 교통/공공 건축과 생활 기반 시설 · BLEND + GLB · 49,852 tris · 애니메이션 1종 · ZIP 2,062,478 bytes · SHA-256 5cf38cc74b420092d2c6381655d7e44aec0eb34a6dcf7f4cbf7d83003b0bf431 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

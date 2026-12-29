@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 운동장 출입문과 방구망",
+ "slug": "ondam-l16",
+ "zip": "ondam-l16.zip",
+ "file": "release:ondam-v1/ondam-l16.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/L16.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, L16)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,l16,공공시설,생활체육과 학교 운동장,animation,blender,ONDAM,L16,생활체육과,학교,운동장,출입문과,방구망",
+ "notes": "공공AX 모델링 시리즈(온담시) L16 · 공공시설/생활체육과 학교 운동장 · BLEND + GLB · 15,162 tris · 애니메이션 1종 · ZIP 761,046 bytes · SHA-256 34b4a9d2bf084d2688ee032db7020afc61de176cac1f303ddc9656b000380deb · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}
