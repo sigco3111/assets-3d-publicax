@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 양개문 우편 운반차",
+ "slug": "ondam-z18",
+ "zip": "ondam-z18.zip",
+ "file": "release:ondam-v1/ondam-z18.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Z18.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Z18)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,z18,가구와 소품,우체국과 소포 물류,animation,blender,ONDAM,Z18,우체국과,소포,물류,양개문,우편,운반차",
+ "notes": "공공AX 모델링 시리즈(온담시) Z18 · 가구와 소품/우체국과 소포 물류 · BLEND + GLB · 16,418 tris · 애니메이션 1종 · ZIP 811,774 bytes · SHA-256 ccf07cf80826e077167078bcbc5b61bebe907d67f5dfa8c7352b43d258b2233c · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 통과식 소포 송장 스캐너",
+ "slug": "ondam-z20",
+ "zip": "ondam-z20.zip",
+ "file": "release:ondam-v1/ondam-z20.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Z20.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Z20)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,z20,공공시설,우체국과 소포 물류,animation,blender,ONDAM,Z20,우체국과,소포,물류,통과식,송장",
+ "notes": "공공AX 모델링 시리즈(온담시) Z20 · 공공시설/우체국과 소포 물류 · BLEND + GLB · 38,999 tris · 애니메이션 1종 · ZIP 1,583,177 bytes · SHA-256 7ec07c1a5237eaa3066f64ec31d1e09f1fef8a1e96c5ce0a8a9fdffc7867e225 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 번호등과 전달 서랍이 달린 우편 창구",
+ "slug": "ondam-z05",
+ "zip": "ondam-z05.zip",
+ "file": "release:ondam-v1/ondam-z05.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Z05.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Z05)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,z05,공공시설,우체국과 소포 물류,animation,blender,ONDAM,Z05,우체국과,소포,물류,번호등과,전달,서랍이",
+ "notes": "공공AX 모델링 시리즈(온담시) Z05 · 공공시설/우체국과 소포 물류 · BLEND + GLB · 46,013 tris · 애니메이션 1종 · ZIP 1,921,895 bytes · SHA-256 550dce19d8717d0a9767e707f0b98ca402d3454efc15cdfffee71fa0ab23bc04 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

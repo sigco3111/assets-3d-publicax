@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 우편물을 싣는 삼륜 집배 자전거",
+ "slug": "ondam-z23",
+ "zip": "ondam-z23.zip",
+ "file": "release:ondam-v1/ondam-z23.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Z23.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Z23)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,z23,차량과 교통,우체국과 소포 물류,animation,blender,ONDAM,Z23,우체국과,소포,물류,우편물을,싣는,삼륜",
+ "notes": "공공AX 모델링 시리즈(온담시) Z23 · 차량과 교통/우체국과 소포 물류 · BLEND + GLB · 54,477 tris · 애니메이션 1종 · ZIP 2,519,225 bytes · SHA-256 3662fe9451469a3dd6d1d8d8b30d9c60626054b191bcf455432f83e49711620f · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

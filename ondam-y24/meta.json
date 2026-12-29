@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 배식창을 들어 올리는 온담 나눔차",
+ "slug": "ondam-y24",
+ "zip": "ondam-y24.zip",
+ "file": "release:ondam-v1/ondam-y24.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Y24.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Y24)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,y24,차량과 교통,임시 생활시설과 구호 물품,animation,blender,ONDAM,Y24,임시,생활시설과,구호,물품,배식창을,들어",
+ "notes": "공공AX 모델링 시리즈(온담시) Y24 · 차량과 교통/임시 생활시설과 구호 물품 · BLEND + GLB · 139,774 tris · 애니메이션 1종 · ZIP 5,869,996 bytes · SHA-256 6a8747b2623d7fbd3771e1ec9a86611feb6d93e3f607e978bf62fa836a48e778 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

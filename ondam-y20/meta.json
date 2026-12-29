@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 열두 칸 이동식 휴대전화 충전함",
+ "slug": "ondam-y20",
+ "zip": "ondam-y20.zip",
+ "file": "release:ondam-v1/ondam-y20.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Y20.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Y20)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,y20,가구와 소품,임시 생활시설과 구호 물품,animation,blender,ONDAM,Y20,임시,생활시설과,구호,물품,열두,이동식",
+ "notes": "공공AX 모델링 시리즈(온담시) Y20 · 가구와 소품/임시 생활시설과 구호 물품 · BLEND + GLB · 59,046 tris · 애니메이션 1종 · ZIP 2,448,759 bytes · SHA-256 9e504b8f39e43507243f8a5ee6aea089ad408ef861f1c68b41414ac2b968462a · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

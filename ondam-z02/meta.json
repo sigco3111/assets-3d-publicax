@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 기울여 넣는 무인 소포 접수함",
+ "slug": "ondam-z02",
+ "zip": "ondam-z02.zip",
+ "file": "release:ondam-v1/ondam-z02.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Z02.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Z02)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,z02,공공시설,우체국과 소포 물류,animation,blender,ONDAM,Z02,우체국과,소포,물류,기울여,넣는,무인",
+ "notes": "공공AX 모델링 시리즈(온담시) Z02 · 공공시설/우체국과 소포 물류 · BLEND + GLB · 25,108 tris · 애니메이션 1종 · ZIP 1,278,229 bytes · SHA-256 c46d81e0d08b921ec722b281643621d54ccf5db09a02bf3fb46b6c13e220035e · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

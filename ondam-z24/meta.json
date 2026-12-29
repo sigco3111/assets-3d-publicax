@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 광장 조형물 편지의 궤도",
+ "slug": "ondam-z24",
+ "zip": "ondam-z24.zip",
+ "file": "release:ondam-v1/ondam-z24.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Z24.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Z24)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,z24,공공시설,우체국과 소포 물류,animation,blender,ONDAM,Z24,우체국과,소포,물류,광장,조형물,편지의",
+ "notes": "공공AX 모델링 시리즈(온담시) Z24 · 공공시설/우체국과 소포 물류 · BLEND + GLB · 47,708 tris · 애니메이션 1종 · ZIP 2,465,568 bytes · SHA-256 3df92be7c3977f08f67efb06233d6476bcbef2dbd2d17dcdd684067eebb28850 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}
