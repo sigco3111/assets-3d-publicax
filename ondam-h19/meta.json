@@ -2,7 +2,7 @@
  "name": "공공AX 온담시 · 입차 인식 차단기",
  "slug": "ondam-h19",
  "zip": "ondam-h19.zip",
- "file": "ondam-h19/ondam-h19.zip",
+ "file": "release:ondam-v1/ondam-h19.zip",
  "author": "obundh (공공AX 모델링 시리즈)",
  "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/H19.zip",
  "license": "CC-BY 4.0",

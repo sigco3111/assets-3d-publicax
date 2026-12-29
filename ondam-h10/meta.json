@@ -2,7 +2,7 @@
  "name": "공공AX 온담시 · 통학로 감속 구간",
  "slug": "ondam-h10",
  "zip": "ondam-h10.zip",
- "file": "ondam-h10/ondam-h10.zip",
+ "file": "release:ondam-v1/ondam-h10.zip",
  "author": "obundh (공공AX 모델링 시리즈)",
  "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/H10.zip",
  "license": "CC-BY 4.0",

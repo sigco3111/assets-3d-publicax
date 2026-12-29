@@ -2,7 +2,7 @@
  "name": "공공AX 온담시 · 24번 저상 시내버스",
  "slug": "ondam-g01",
  "zip": "ondam-g01.zip",
- "file": "ondam-g01/ondam-g01.zip",
+ "file": "release:ondam-v1/ondam-g01.zip",
  "author": "obundh (공공AX 모델링 시리즈)",
  "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/G01.zip",
  "license": "CC-BY 4.0",

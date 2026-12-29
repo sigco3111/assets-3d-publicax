@@ -2,7 +2,7 @@
  "name": "공공AX 온담시 · 저상버스 정차 구간",
  "slug": "ondam-h07",
  "zip": "ondam-h07.zip",
- "file": "ondam-h07/ondam-h07.zip",
+ "file": "release:ondam-v1/ondam-h07.zip",
  "author": "obundh (공공AX 모델링 시리즈)",
  "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/H07.zip",
  "license": "CC-BY 4.0",
