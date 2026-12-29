@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 네 칸 온식 배식대",
+ "slug": "ondam-w10",
+ "zip": "ondam-w10.zip",
+ "file": "release:ondam-v1/ondam-w10.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/W10.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, W10)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,w10,가구와 소품,급식실과 공공 식당,animation,blender,ONDAM,W10,급식실과,공공,식당,온식,배식대,급식",
+ "notes": "공공AX 모델링 시리즈(온담시) W10 · 가구와 소품/급식실과 공공 식당 · BLEND + GLB · 127,429 tris · 애니메이션 1종 · ZIP 5,983,031 bytes · SHA-256 8396e73b28db435a8f98206a031f366d72ffb510c82c27437321a8c02fceadf1 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

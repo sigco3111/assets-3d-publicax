@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 열풍 스팀 오븐",
+ "slug": "ondam-w18",
+ "zip": "ondam-w18.zip",
+ "file": "release:ondam-v1/ondam-w18.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/W18.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, W18)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,w18,가구와 소품,급식실과 공공 식당,animation,blender,ONDAM,W18,급식실과,공공,식당,열풍,스팀,오븐",
+ "notes": "공공AX 모델링 시리즈(온담시) W18 · 가구와 소품/급식실과 공공 식당 · BLEND + GLB · 65,845 tris · 애니메이션 1종 · ZIP 3,309,026 bytes · SHA-256 0e29c9a22f29d7e6c89f108d34d04686236e1fd7b9c85910f66ea51629951eb7 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

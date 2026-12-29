@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 두 통 잔반 분리대",
+ "slug": "ondam-w13",
+ "zip": "ondam-w13.zip",
+ "file": "release:ondam-v1/ondam-w13.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/W13.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, W13)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,w13,공공시설,급식실과 공공 식당,animation,blender,ONDAM,W13,급식실과,공공,식당,잔반,분리대,급식",
+ "notes": "공공AX 모델링 시리즈(온담시) W13 · 공공시설/급식실과 공공 식당 · BLEND + GLB · 30,033 tris · 애니메이션 1종 · ZIP 1,182,883 bytes · SHA-256 829ada24aa037d85a91fb1f7050ff32b9c032b279cb68183161e78a07883050d · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

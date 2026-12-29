@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 승강 화면이 달린 부채꼴 의원석",
+ "slug": "ondam-x01",
+ "zip": "ondam-x01.zip",
+ "file": "release:ondam-v1/ondam-x01.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/X01.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, X01)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,x01,가구와 소품,시의회와 주민 공청회,animation,blender,ONDAM,X01,시의회와,주민,공청회,승강,화면이,달린",
+ "notes": "공공AX 모델링 시리즈(온담시) X01 · 가구와 소품/시의회와 주민 공청회 · BLEND + GLB · 34,573 tris · 애니메이션 1종 · ZIP 1,570,227 bytes · SHA-256 08ba921612b0cc92fd02a9adc9b8b08463fd34781bdc60dd225d2bdaf0843d0f · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

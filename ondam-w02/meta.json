@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 포개는 급식실 의자",
+ "slug": "ondam-w02",
+ "zip": "ondam-w02.zip",
+ "file": "release:ondam-v1/ondam-w02.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/W02.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, W02)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,w02,가구와 소품,급식실과 공공 식당,static,blender,ONDAM,W02,급식실과,공공,식당,포개는,급식실,의자",
+ "notes": "공공AX 모델링 시리즈(온담시) W02 · 가구와 소품/급식실과 공공 식당 · BLEND + GLB · 9,932 tris · 애니메이션 0종 · ZIP 542,878 bytes · SHA-256 7b5cf4becef2d0642157611c2d0ac3c8e79a5f811a443af8fdeac29344cfb563 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

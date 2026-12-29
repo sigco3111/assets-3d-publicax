@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 식판 회수 롤러 이송대",
+ "slug": "ondam-w14",
+ "zip": "ondam-w14.zip",
+ "file": "release:ondam-v1/ondam-w14.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/W14.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, W14)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,w14,가구와 소품,급식실과 공공 식당,animation,blender,ONDAM,W14,급식실과,공공,식당,식판,회수,롤러",
+ "notes": "공공AX 모델링 시리즈(온담시) W14 · 가구와 소품/급식실과 공공 식당 · BLEND + GLB · 48,176 tris · 애니메이션 1종 · ZIP 1,857,867 bytes · SHA-256 160525cd362e028c609c5387e3605b2f67034d1bbd9aeb1bd808d4eafc9e09bb · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

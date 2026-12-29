@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 물컵 보관장과 회수 서랍",
+ "slug": "ondam-w06",
+ "zip": "ondam-w06.zip",
+ "file": "release:ondam-v1/ondam-w06.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/W06.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, W06)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,w06,가구와 소품,급식실과 공공 식당,animation,blender,ONDAM,W06,급식실과,공공,식당,물컵,보관장과,회수",
+ "notes": "공공AX 모델링 시리즈(온담시) W06 · 가구와 소품/급식실과 공공 식당 · BLEND + GLB · 86,423 tris · 애니메이션 1종 · ZIP 2,847,586 bytes · SHA-256 a3db90375dfa5190e2d47fa85f50388d2a721e57c5e2ec4862303c2a86b36d48 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 그릇 이송 자동 밥 배식기",
+ "slug": "ondam-w09",
+ "zip": "ondam-w09.zip",
+ "file": "release:ondam-v1/ondam-w09.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/W09.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, W09)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,w09,가구와 소품,급식실과 공공 식당,animation,blender,ONDAM,W09,급식실과,공공,식당,그릇,이송,자동",
+ "notes": "공공AX 모델링 시리즈(온담시) W09 · 가구와 소품/급식실과 공공 식당 · BLEND + GLB · 39,522 tris · 애니메이션 1종 · ZIP 1,976,009 bytes · SHA-256 25ee29ce805e4b14f9922e6fd58b7fe7e497123d8c06a648070ce6dde8f67ed0 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 복지관 배달 보온 도시락",
+ "slug": "ondam-w04",
+ "zip": "ondam-w04.zip",
+ "file": "release:ondam-v1/ondam-w04.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/W04.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, W04)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,w04,가구와 소품,급식실과 공공 식당,animation,blender,ONDAM,W04,급식실과,공공,식당,복지관,배달,보온",
+ "notes": "공공AX 모델링 시리즈(온담시) W04 · 가구와 소품/급식실과 공공 식당 · BLEND + GLB · 43,875 tris · 애니메이션 1종 · ZIP 2,449,484 bytes · SHA-256 b94289bba7a1de095fecbb9be5aaf451fec5c1c48a7d2cd5accf0afd4be9a128 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

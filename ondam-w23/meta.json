@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 회전식 주간 식단과 제철 재료 안내판",
+ "slug": "ondam-w23",
+ "zip": "ondam-w23.zip",
+ "file": "release:ondam-v1/ondam-w23.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/W23.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, W23)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,w23,공공시설,급식실과 공공 식당,animation,blender,ONDAM,W23,급식실과,공공,식당,회전식,주간,식단과",
+ "notes": "공공AX 모델링 시리즈(온담시) W23 · 공공시설/급식실과 공공 식당 · BLEND + GLB · 24,888 tris · 애니메이션 1종 · ZIP 1,363,543 bytes · SHA-256 e933458ababa9a6e2dbd0dc1be712f5f02705a0d81aa498c4a4a59fd481e3da8 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

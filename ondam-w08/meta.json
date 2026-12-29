@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 이동식 국 배식 솥",
+ "slug": "ondam-w08",
+ "zip": "ondam-w08.zip",
+ "file": "release:ondam-v1/ondam-w08.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/W08.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, W08)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,w08,가구와 소품,급식실과 공공 식당,animation,blender,ONDAM,W08,급식실과,공공,식당,이동식,배식",
+ "notes": "공공AX 모델링 시리즈(온담시) W08 · 가구와 소품/급식실과 공공 식당 · BLEND + GLB · 35,662 tris · 애니메이션 1종 · ZIP 1,597,437 bytes · SHA-256 144c314026a14faebc8e48e4076758898d2d6724decc8b1449b2d6b733b26abf · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

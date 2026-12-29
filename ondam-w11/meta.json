@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 샐러드와 제철 과일 냉장대",
+ "slug": "ondam-w11",
+ "zip": "ondam-w11.zip",
+ "file": "release:ondam-v1/ondam-w11.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/W11.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, W11)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,w11,가구와 소품,급식실과 공공 식당,animation,blender,ONDAM,W11,급식실과,공공,식당,샐러드와,제철,과일",
+ "notes": "공공AX 모델링 시리즈(온담시) W11 · 가구와 소품/급식실과 공공 식당 · BLEND + GLB · 68,570 tris · 애니메이션 1종 · ZIP 3,807,058 bytes · SHA-256 65b0a08054d780eef7ac3a9791e03e2a62d70f90486945a8b27a9448801aa452 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}
