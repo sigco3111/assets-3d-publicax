@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 해솔경기장 중계기록실",
+ "slug": "ondam-u24",
+ "zip": "ondam-u24.zip",
+ "file": "release:ondam-v1/ondam-u24.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/U24.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, U24)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,u24,건물,경기장과 행사 운영 시설,animation,blender,ONDAM,U24,경기장과,행사,운영,시설,해솔경기장,중계기록실",
+ "notes": "공공AX 모델링 시리즈(온담시) U24 · 건물/경기장과 행사 운영 시설 · BLEND + GLB · 67,703 tris · 애니메이션 1종 · ZIP 3,008,992 bytes · SHA-256 fc798ac717a99f572227be910a91e0cbf0b3b11a64f99b940fc3d6dfa7f03850 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 건물"
+}

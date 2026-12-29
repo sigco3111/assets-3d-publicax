@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 세 축 우주훈련기",
+ "slug": "ondam-t22",
+ "zip": "ondam-t22.zip",
+ "file": "release:ondam-v1/ondam-t22.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/T22.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, T22)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,t22,공공시설,별마루 시민천문과학관,animation,blender,ONDAM,T22,별마루,시민천문과학관,우주훈련기,공공,과학관,체험관",
+ "notes": "공공AX 모델링 시리즈(온담시) T22 · 공공시설/별마루 시민천문과학관 · BLEND + GLB · 39,167 tris · 애니메이션 1종 · ZIP 2,386,372 bytes · SHA-256 f00cb827fd17c252233348a1df22ddde448841ac9afce69ae998b93e1ea61100 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

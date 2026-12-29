@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 여름 그늘 냉풍 아치",
+ "slug": "ondam-u23",
+ "zip": "ondam-u23.zip",
+ "file": "release:ondam-v1/ondam-u23.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/U23.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, U23)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,u23,공공시설,경기장과 행사 운영 시설,animation,blender,ONDAM,U23,경기장과,행사,운영,시설,여름,그늘",
+ "notes": "공공AX 모델링 시리즈(온담시) U23 · 공공시설/경기장과 행사 운영 시설 · BLEND + GLB · 29,724 tris · 애니메이션 1종 · ZIP 1,337,949 bytes · SHA-256 586aeb8d425b6221378f613b0882a69098694d10d4953cd6a9c774a564a1691b · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

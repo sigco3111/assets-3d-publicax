@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 운동장 수동 라인기",
+ "slug": "ondam-u20",
+ "zip": "ondam-u20.zip",
+ "file": "release:ondam-v1/ondam-u20.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/U20.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, U20)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,u20,가구와 소품,경기장과 행사 운영 시설,animation,blender,ONDAM,U20,경기장과,행사,운영,시설,운동장,수동",
+ "notes": "공공AX 모델링 시리즈(온담시) U20 · 가구와 소품/경기장과 행사 운영 시설 · BLEND + GLB · 14,304 tris · 애니메이션 1종 · ZIP 735,185 bytes · SHA-256 4dd4d8ac158430138490b8aad7cfcdb6e75f233d300ca0f9d49c542b93d86f52 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

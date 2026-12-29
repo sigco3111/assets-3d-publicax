@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 체육공원 용품 창고",
+ "slug": "ondam-u19",
+ "zip": "ondam-u19.zip",
+ "file": "release:ondam-v1/ondam-u19.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/U19.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, U19)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,u19,건물,경기장과 행사 운영 시설,animation,blender,ONDAM,U19,경기장과,행사,운영,시설,체육공원,용품",
+ "notes": "공공AX 모델링 시리즈(온담시) U19 · 건물/경기장과 행사 운영 시설 · BLEND + GLB · 43,657 tris · 애니메이션 1종 · ZIP 1,879,116 bytes · SHA-256 e79a002652adb5d80f93ba28e488b3e098a9f41176b4d9420e811df51f5c2942 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 건물"
+}

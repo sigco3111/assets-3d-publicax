@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 해솔공원 매표소",
+ "slug": "ondam-u06",
+ "zip": "ondam-u06.zip",
+ "file": "release:ondam-v1/ondam-u06.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/U06.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, U06)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,u06,건물,경기장과 행사 운영 시설,animation,blender,ONDAM,U06,경기장과,행사,운영,시설,해솔공원,매표소",
+ "notes": "공공AX 모델링 시리즈(온담시) U06 · 건물/경기장과 행사 운영 시설 · BLEND + GLB · 28,664 tris · 애니메이션 1종 · ZIP 1,237,584 bytes · SHA-256 8160f3c938676ccac01df7843e060be8341dcde74d843492b555de521ae8de3c · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 건물"
+}

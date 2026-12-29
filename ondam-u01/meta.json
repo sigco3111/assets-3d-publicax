@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 6.8m 관람석 막 지붕",
+ "slug": "ondam-u01",
+ "zip": "ondam-u01.zip",
+ "file": "release:ondam-v1/ondam-u01.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/U01.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, U01)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,u01,공공시설,경기장과 행사 운영 시설,static,blender,ONDAM,U01,경기장과,행사,운영,시설,6.8m,관람석",
+ "notes": "공공AX 모델링 시리즈(온담시) U01 · 공공시설/경기장과 행사 운영 시설 · BLEND + GLB · 15,286 tris · 애니메이션 0종 · ZIP 968,752 bytes · SHA-256 02ef667363d0467a5b91b67eb2e1713cad4e68860021e671516e045a706cb0bf · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

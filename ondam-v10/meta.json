@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 24칸 태블릿 충전 보관함",
+ "slug": "ondam-v10",
+ "zip": "ondam-v10.zip",
+ "file": "release:ondam-v1/ondam-v10.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/V10.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, V10)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,v10,가구와 소품,교실과 수업 교구,animation,blender,ONDAM,V10,교실과,수업,교구,24칸,태블릿,충전",
+ "notes": "공공AX 모델링 시리즈(온담시) V10 · 가구와 소품/교실과 수업 교구 · BLEND + GLB · 81,239 tris · 애니메이션 1종 · ZIP 2,960,451 bytes · SHA-256 2081ff224f20dd8de895d0991fe92c91ee3db646ea7dcb998e61f1c27c3b4288 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

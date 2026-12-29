@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 별고리 공중열차",
+ "slug": "ondam-t23",
+ "zip": "ondam-t23.zip",
+ "file": "release:ondam-v1/ondam-t23.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/T23.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, T23)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,t23,차량과 교통,별마루 시민천문과학관,animation,blender,ONDAM,T23,별마루,시민천문과학관,별고리,공중열차,공공,과학관",
+ "notes": "공공AX 모델링 시리즈(온담시) T23 · 차량과 교통/별마루 시민천문과학관 · BLEND + GLB · 66,747 tris · 애니메이션 1종 · ZIP 3,727,994 bytes · SHA-256 73a309130795c08203c0d4c910c99b4d2e2c025e18d53af897dc04ad866dea66 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 세 면 회전 행사 안내판",
+ "slug": "ondam-u15",
+ "zip": "ondam-u15.zip",
+ "file": "release:ondam-v1/ondam-u15.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/U15.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, U15)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,u15,공공시설,경기장과 행사 운영 시설,animation,blender,ONDAM,U15,경기장과,행사,운영,시설,회전",
+ "notes": "공공AX 모델링 시리즈(온담시) U15 · 공공시설/경기장과 행사 운영 시설 · BLEND + GLB · 12,550 tris · 애니메이션 1종 · ZIP 901,958 bytes · SHA-256 1c93b57b7738a6d9e6c94276a165ed4d464ab9ec88897d3c0333966897aad41d · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

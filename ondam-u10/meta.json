@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 온담시 승강 깃대",
+ "slug": "ondam-u10",
+ "zip": "ondam-u10.zip",
+ "file": "release:ondam-v1/ondam-u10.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/U10.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, U10)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,u10,공공시설,경기장과 행사 운영 시설,animation,blender,ONDAM,U10,경기장과,행사,운영,시설,온담시,승강",
+ "notes": "공공AX 모델링 시리즈(온담시) U10 · 공공시설/경기장과 행사 운영 시설 · BLEND + GLB · 11,256 tris · 애니메이션 1종 · ZIP 944,713 bytes · SHA-256 00b1b6290f369f5448a267da1df8fc8ec32e304c13490024972b7123d56e569f · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

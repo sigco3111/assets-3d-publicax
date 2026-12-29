@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 행사용 이동 앰프와 무선 마이크",
+ "slug": "ondam-u14",
+ "zip": "ondam-u14.zip",
+ "file": "release:ondam-v1/ondam-u14.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/U14.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, U14)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,u14,가구와 소품,경기장과 행사 운영 시설,animation,blender,ONDAM,U14,경기장과,행사,운영,시설,행사용,이동",
+ "notes": "공공AX 모델링 시리즈(온담시) U14 · 가구와 소품/경기장과 행사 운영 시설 · BLEND + GLB · 26,329 tris · 애니메이션 1종 · ZIP 1,146,595 bytes · SHA-256 6bc9c01fdb0d30d99fa08ab47cf3a8ee02f8af5f316fc561618b9bfa72b3b457 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

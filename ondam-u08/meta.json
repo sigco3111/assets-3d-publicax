@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 양쪽으로 열리는 넓은 출입구",
+ "slug": "ondam-u08",
+ "zip": "ondam-u08.zip",
+ "file": "release:ondam-v1/ondam-u08.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/U08.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, U08)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,u08,공공시설,경기장과 행사 운영 시설,animation,blender,ONDAM,U08,경기장과,행사,운영,시설,양쪽으로,열리는",
+ "notes": "공공AX 모델링 시리즈(온담시) U08 · 공공시설/경기장과 행사 운영 시설 · BLEND + GLB · 24,360 tris · 애니메이션 1종 · ZIP 1,046,041 bytes · SHA-256 1b232ee2ff91d220c44adbdf1d2313e6f9bbef28dbbd953e740a4ade36ef2bd0 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

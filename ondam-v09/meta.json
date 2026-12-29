@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 여섯 단 미술 작품 건조대",
+ "slug": "ondam-v09",
+ "zip": "ondam-v09.zip",
+ "file": "release:ondam-v1/ondam-v09.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/V09.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, V09)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,v09,가구와 소품,교실과 수업 교구,animation,blender,ONDAM,V09,교실과,수업,교구,여섯,미술,작품",
+ "notes": "공공AX 모델링 시리즈(온담시) V09 · 가구와 소품/교실과 수업 교구 · BLEND + GLB · 29,641 tris · 애니메이션 1종 · ZIP 1,423,771 bytes · SHA-256 b8a11015fe0bd301d7009c8ed732a1fa1441964adab5157e3d842e0d359df856 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

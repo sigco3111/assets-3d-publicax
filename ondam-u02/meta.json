@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 각도 조절 15등 조명탑",
+ "slug": "ondam-u02",
+ "zip": "ondam-u02.zip",
+ "file": "release:ondam-v1/ondam-u02.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/U02.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, U02)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,u02,공공시설,경기장과 행사 운영 시설,animation,blender,ONDAM,U02,경기장과,행사,운영,시설,각도,조절",
+ "notes": "공공AX 모델링 시리즈(온담시) U02 · 공공시설/경기장과 행사 운영 시설 · BLEND + GLB · 31,470 tris · 애니메이션 1종 · ZIP 1,395,646 bytes · SHA-256 d9d394cfd611567d70a60a22366faf0075befe522ac575cc60e148fdde5cb38e · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

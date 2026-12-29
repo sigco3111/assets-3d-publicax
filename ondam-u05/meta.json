@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 해솔체육공원 남문",
+ "slug": "ondam-u05",
+ "zip": "ondam-u05.zip",
+ "file": "release:ondam-v1/ondam-u05.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/U05.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, U05)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,u05,공공시설,경기장과 행사 운영 시설,static,blender,ONDAM,U05,경기장과,행사,운영,시설,해솔체육공원,남문",
+ "notes": "공공AX 모델링 시리즈(온담시) U05 · 공공시설/경기장과 행사 운영 시설 · BLEND + GLB · 38,666 tris · 애니메이션 0종 · ZIP 1,868,577 bytes · SHA-256 7a10cf12882eca333a176452c3d2884420b8ab9207e945b3c20f3d56c66380ab · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

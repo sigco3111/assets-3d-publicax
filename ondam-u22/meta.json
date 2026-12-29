@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 물쉼터 이동 급수차",
+ "slug": "ondam-u22",
+ "zip": "ondam-u22.zip",
+ "file": "release:ondam-v1/ondam-u22.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/U22.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, U22)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,u22,가구와 소품,경기장과 행사 운영 시설,animation,blender,ONDAM,U22,경기장과,행사,운영,시설,물쉼터,이동",
+ "notes": "공공AX 모델링 시리즈(온담시) U22 · 가구와 소품/경기장과 행사 운영 시설 · BLEND + GLB · 35,031 tris · 애니메이션 1종 · ZIP 1,523,419 bytes · SHA-256 f93f25ca54553fd497881186032af4dd3d5f8102402e4830a889862ccb68e2b5 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}
