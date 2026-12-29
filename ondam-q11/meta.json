@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 투명창 송수 펌프",
+ "slug": "ondam-q11",
+ "zip": "ondam-q11.zip",
+ "file": "release:ondam-v1/ondam-q11.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Q11.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Q11)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,q11,공공시설,물빛 물길공원,animation,blender,ONDAM,Q11,물빛,물길공원,투명창,송수,펌프,송수펌프",
+ "notes": "공공AX 모델링 시리즈(온담시) Q11 · 공공시설/물빛 물길공원 · BLEND + GLB · 26,648 tris · 애니메이션 1종 · ZIP 1,279,024 bytes · SHA-256 85441de608b7433a5d7c1b5dedcabe8505ced0ccac0f6dc85be4bcece26af276 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

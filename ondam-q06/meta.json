@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 송어가 오르는 어도",
+ "slug": "ondam-q06",
+ "zip": "ondam-q06.zip",
+ "file": "release:ondam-v1/ondam-q06.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Q06.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Q06)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,q06,공공시설,물빛 물길공원,animation,blender,ONDAM,Q06,물빛,물길공원,송어가,오르는,어도",
+ "notes": "공공AX 모델링 시리즈(온담시) Q06 · 공공시설/물빛 물길공원 · BLEND + GLB · 43,866 tris · 애니메이션 1종 · ZIP 2,724,498 bytes · SHA-256 436931b1680c1ed93aff040ff2118a8bc559e31476aba6f6ffdb29b08f8fb580 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 물새 관찰 오두막",
+ "slug": "ondam-p21",
+ "zip": "ondam-p21.zip",
+ "file": "release:ondam-v1/ondam-p21.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/P21.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, P21)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,p21,건물,솔여울 자연휴양림,animation,blender,ONDAM,P21,솔여울,자연휴양림,물새,관찰,오두막,생태학습",
+ "notes": "공공AX 모델링 시리즈(온담시) P21 · 건물/솔여울 자연휴양림 · BLEND + GLB · 36,989 tris · 애니메이션 1종 · ZIP 2,473,245 bytes · SHA-256 3e2d476fb7f595e9e5730a5eb6b218d185651b7612da39724cd1f1d0c4178086 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 건물"
+}

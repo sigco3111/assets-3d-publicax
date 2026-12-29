@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 강가 눈금 수위계",
+ "slug": "ondam-q07",
+ "zip": "ondam-q07.zip",
+ "file": "release:ondam-v1/ondam-q07.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Q07.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Q07)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,q07,공공시설,물빛 물길공원,animation,blender,ONDAM,Q07,물빛,물길공원,강가,눈금,수위계,강변",
+ "notes": "공공AX 모델링 시리즈(온담시) Q07 · 공공시설/물빛 물길공원 · BLEND + GLB · 14,538 tris · 애니메이션 1종 · ZIP 695,998 bytes · SHA-256 451585318e66b30b3b7815e69c5eaa43775245ee3c9a1966fdc576f1fffe064e · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

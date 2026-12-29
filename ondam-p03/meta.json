@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 솔여울 탐방로 들머리",
+ "slug": "ondam-p03",
+ "zip": "ondam-p03.zip",
+ "file": "release:ondam-v1/ondam-p03.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/P03.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, P03)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,p03,공공시설,솔여울 자연휴양림,static,blender,ONDAM,P03,솔여울,자연휴양림,탐방로,들머리,입구",
+ "notes": "공공AX 모델링 시리즈(온담시) P03 · 공공시설/솔여울 자연휴양림 · BLEND + GLB · 19,818 tris · 애니메이션 0종 · ZIP 1,050,023 bytes · SHA-256 e616054f16919e7f81ed3219632e289e78e105cc15c4bdc681cd7522e619bebf · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

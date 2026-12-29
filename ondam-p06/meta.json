@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 솔내 계곡 출렁다리",
+ "slug": "ondam-p06",
+ "zip": "ondam-p06.zip",
+ "file": "release:ondam-v1/ondam-p06.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/P06.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, P06)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,p06,차량과 교통,솔여울 자연휴양림,static,blender,ONDAM,P06,솔여울,자연휴양림,솔내,계곡,출렁다리",
+ "notes": "공공AX 모델링 시리즈(온담시) P06 · 차량과 교통/솔여울 자연휴양림 · BLEND + GLB · 69,740 tris · 애니메이션 0종 · ZIP 3,317,777 bytes · SHA-256 bf575338cad8f7d5b25c029e2ce2c648c901143547793a705ad681d1dcc35f5a · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

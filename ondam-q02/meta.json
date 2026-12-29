@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 물빛 물순환 배움관",
+ "slug": "ondam-q02",
+ "zip": "ondam-q02.zip",
+ "file": "release:ondam-v1/ondam-q02.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Q02.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Q02)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,q02,건물,물빛 물길공원,animation,blender,ONDAM,Q02,물빛,물길공원,물순환,배움관",
+ "notes": "공공AX 모델링 시리즈(온담시) Q02 · 건물/물빛 물길공원 · BLEND + GLB · 51,889 tris · 애니메이션 1종 · ZIP 2,976,453 bytes · SHA-256 bc78e55fce609d14d4e2012180d84e2fb8f86293c9e26e26f3d7f46f7660257b · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 건물"
+}

@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 숲길 관리 전동차 12호",
+ "slug": "ondam-p11",
+ "zip": "ondam-p11.zip",
+ "file": "release:ondam-v1/ondam-p11.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/P11.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, P11)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,p11,차량과 교통,솔여울 자연휴양림,animation,blender,ONDAM,P11,솔여울,자연휴양림,숲길,관리,전동차,12호",
+ "notes": "공공AX 모델링 시리즈(온담시) P11 · 차량과 교통/솔여울 자연휴양림 · BLEND + GLB · 62,684 tris · 애니메이션 1종 · ZIP 2,831,200 bytes · SHA-256 8e4196ba100183715bc10b4c1323de6e06cc97deab346f22725f2903cfd8cdf0 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

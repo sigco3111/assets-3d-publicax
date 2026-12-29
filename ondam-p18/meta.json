@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 솔내 불멍 화로",
+ "slug": "ondam-p18",
+ "zip": "ondam-p18.zip",
+ "file": "release:ondam-v1/ondam-p18.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/P18.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, P18)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,p18,가구와 소품,솔여울 자연휴양림,animation,blender,ONDAM,P18,솔여울,자연휴양림,솔내,불멍,화로,야외",
+ "notes": "공공AX 모델링 시리즈(온담시) P18 · 가구와 소품/솔여울 자연휴양림 · BLEND + GLB · 25,700 tris · 애니메이션 1종 · ZIP 1,966,353 bytes · SHA-256 1e11a303977d95323c17e64ea2b7281e2695bac42f4339e4b7ddb6a44fede8ff · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}
