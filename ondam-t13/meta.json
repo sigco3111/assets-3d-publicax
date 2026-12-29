@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 샛별 궤도 실험실",
+ "slug": "ondam-t13",
+ "zip": "ondam-t13.zip",
+ "file": "release:ondam-v1/ondam-t13.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/T13.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, T13)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,t13,공공시설,별마루 시민천문과학관,animation,blender,ONDAM,T13,별마루,시민천문과학관,샛별,궤도,실험실,공공",
+ "notes": "공공AX 모델링 시리즈(온담시) T13 · 공공시설/별마루 시민천문과학관 · BLEND + GLB · 41,717 tris · 애니메이션 1종 · ZIP 1,916,498 bytes · SHA-256 756b698278d03b0bd3708113f3f8bdef262771cd3bf560c39f2cf99d26d2a460 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

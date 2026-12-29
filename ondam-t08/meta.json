@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 은파 전파관측소",
+ "slug": "ondam-t08",
+ "zip": "ondam-t08.zip",
+ "file": "release:ondam-v1/ondam-t08.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/T08.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, T08)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,t08,공공시설,별마루 시민천문과학관,animation,blender,ONDAM,T08,별마루,시민천문과학관,은파,전파관측소,공공,야외",
+ "notes": "공공AX 모델링 시리즈(온담시) T08 · 공공시설/별마루 시민천문과학관 · BLEND + GLB · 69,238 tris · 애니메이션 1종 · ZIP 4,788,325 bytes · SHA-256 161b80cab5cbab89109f49a8ae557019aecc017b1579e92b28f079cd9d8e386d · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

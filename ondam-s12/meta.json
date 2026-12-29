@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 사과 크기 선별기",
+ "slug": "ondam-s12",
+ "zip": "ondam-s12.zip",
+ "file": "release:ondam-v1/ondam-s12.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/S12.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, S12)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,s12,공공시설,들빛 농업체험마을,animation,blender,ONDAM,S12,들빛,농업체험마을,사과,크기,선별기,농업",
+ "notes": "공공AX 모델링 시리즈(온담시) S12 · 공공시설/들빛 농업체험마을 · BLEND + GLB · 54,227 tris · 애니메이션 1종 · ZIP 3,137,697 bytes · SHA-256 3f4aba83e9433f0ec4538ed44ef915b36848c62ee2766502b44b1d29d960189e · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

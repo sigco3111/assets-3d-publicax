@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 꿀벌 관찰장과 벌통",
+ "slug": "ondam-s15",
+ "zip": "ondam-s15.zip",
+ "file": "release:ondam-v1/ondam-s15.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/S15.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, S15)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,s15,공공시설,들빛 농업체험마을,animation,blender,ONDAM,S15,들빛,농업체험마을,꿀벌,관찰장과,벌통,과수원",
+ "notes": "공공AX 모델링 시리즈(온담시) S15 · 공공시설/들빛 농업체험마을 · BLEND + GLB · 58,271 tris · 애니메이션 1종 · ZIP 3,077,502 bytes · SHA-256 5ea38d73d40b96eb44f9f32ba499505d9a52243889a41cec6084f90be3e79354 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 별누리 1호 전시 로켓",
+ "slug": "ondam-t09",
+ "zip": "ondam-t09.zip",
+ "file": "release:ondam-v1/ondam-t09.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/T09.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, T09)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,t09,공공시설,별마루 시민천문과학관,animation,blender,ONDAM,T09,별마루,시민천문과학관,별누리,1호,전시,로켓",
+ "notes": "공공AX 모델링 시리즈(온담시) T09 · 공공시설/별마루 시민천문과학관 · BLEND + GLB · 70,644 tris · 애니메이션 1종 · ZIP 3,371,564 bytes · SHA-256 e3ccc41df2a937590ce489d68226d3e9b493cefb85fb7caeea2ae15fe5ac1366 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

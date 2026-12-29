@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 양극 별빛 투영기",
+ "slug": "ondam-t04",
+ "zip": "ondam-t04.zip",
+ "file": "release:ondam-v1/ondam-t04.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/T04.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, T04)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,t04,가구와 소품,별마루 시민천문과학관,animation,blender,ONDAM,T04,별마루,시민천문과학관,양극,별빛,투영기,공공",
+ "notes": "공공AX 모델링 시리즈(온담시) T04 · 가구와 소품/별마루 시민천문과학관 · BLEND + GLB · 40,655 tris · 애니메이션 1종 · ZIP 2,503,571 bytes · SHA-256 944789281c25b1e9ee834529ce60f097444fa764f49fb32523484c769aea7626 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 소품"
+}

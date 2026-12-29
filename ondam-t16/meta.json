@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 여울 여섯 바퀴 탐사차",
+ "slug": "ondam-t16",
+ "zip": "ondam-t16.zip",
+ "file": "release:ondam-v1/ondam-t16.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/T16.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, T16)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,t16,차량과 교통,별마루 시민천문과학관,animation,blender,ONDAM,T16,별마루,시민천문과학관,여울,여섯,바퀴,탐사차",
+ "notes": "공공AX 모델링 시리즈(온담시) T16 · 차량과 교통/별마루 시민천문과학관 · BLEND + GLB · 31,316 tris · 애니메이션 1종 · ZIP 1,713,658 bytes · SHA-256 a47126d404bc11d5dfec9580df2cffbce0ae2a8e257e9f23e2acf0c2d36021ba · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

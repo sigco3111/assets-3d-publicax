@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 하늘솔 우주왕복선",
+ "slug": "ondam-t11",
+ "zip": "ondam-t11.zip",
+ "file": "release:ondam-v1/ondam-t11.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/T11.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, T11)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,t11,공공시설,별마루 시민천문과학관,animation,blender,ONDAM,T11,별마루,시민천문과학관,하늘솔,우주왕복선,공공,우주과학관",
+ "notes": "공공AX 모델링 시리즈(온담시) T11 · 공공시설/별마루 시민천문과학관 · BLEND + GLB · 53,294 tris · 애니메이션 1종 · ZIP 2,712,088 bytes · SHA-256 835273e5a90902099de7a4357caa170fcb1ce44275e1e0c8c647c9cc9f3afa92 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

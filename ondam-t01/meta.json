@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 별마루 시민천문대",
+ "slug": "ondam-t01",
+ "zip": "ondam-t01.zip",
+ "file": "release:ondam-v1/ondam-t01.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/T01.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, T01)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,t01,건물,별마루 시민천문과학관,animation,blender,ONDAM,T01,별마루,시민천문과학관,시민천문대,공공,천문대",
+ "notes": "공공AX 모델링 시리즈(온담시) T01 · 건물/별마루 시민천문과학관 · BLEND + GLB · 188,107 tris · 애니메이션 1종 · ZIP 10,023,228 bytes · SHA-256 b83d4ceae84a27145eba0abd2f1b9cb4cd24866d74516745fb9983d2234c5ae6 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 건물"
+}

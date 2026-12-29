@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 들빛 560 곡물 콤바인",
+ "slug": "ondam-s05",
+ "zip": "ondam-s05.zip",
+ "file": "release:ondam-v1/ondam-s05.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/S05.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, S05)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,s05,차량과 교통,들빛 농업체험마을,animation,blender,ONDAM,S05,들빛,농업체험마을,560,곡물,콤바인",
+ "notes": "공공AX 모델링 시리즈(온담시) S05 · 차량과 교통/들빛 농업체험마을 · BLEND + GLB · 89,058 tris · 애니메이션 1종 · ZIP 4,271,835 bytes · SHA-256 92ebdb7d9a02842b73d2d0b0ed3ef59b60b60f3f98f5152177d17dea27ff6713 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

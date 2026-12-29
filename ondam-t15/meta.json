@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 달빛 15호 착륙선",
+ "slug": "ondam-t15",
+ "zip": "ondam-t15.zip",
+ "file": "release:ondam-v1/ondam-t15.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/T15.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, T15)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,t15,공공시설,별마루 시민천문과학관,animation,blender,ONDAM,T15,별마루,시민천문과학관,달빛,15호,착륙선,공공",
+ "notes": "공공AX 모델링 시리즈(온담시) T15 · 공공시설/별마루 시민천문과학관 · BLEND + GLB · 30,082 tris · 애니메이션 1종 · ZIP 1,749,407 bytes · SHA-256 7041882e7f4acb05e8484d35153befb7f4a98da672aeec5dc176b5a38d645fcd · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}
