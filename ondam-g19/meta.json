@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 토목공사 덤프트럭",
+ "slug": "ondam-g19",
+ "zip": "ondam-g19.zip",
+ "file": "ondam-g19/ondam-g19.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/G19.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, G19)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,g19,차량과 교통,대중교통과 공공차량,animation,blender,ONDAM,G19,대중교통과,공공차량,토목공사,덤프트럭,토목",
+ "notes": "공공AX 모델링 시리즈(온담시) G19 · 차량과 교통/대중교통과 공공차량 · BLEND + GLB · 121,967 tris · 애니메이션 1종 · ZIP 4,723,740 bytes · SHA-256 78704074267849d750db64fce8fd50c8839d63421cfc7a2443ab1743757dc273 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

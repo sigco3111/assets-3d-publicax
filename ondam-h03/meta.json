@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 삼거리와 연속 보도",
+ "slug": "ondam-h03",
+ "zip": "ondam-h03.zip",
+ "file": "ondam-h03/ondam-h03.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/H03.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, H03)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,h03,차량과 교통,도로와 보행 공간,static,blender,ONDAM,H03,도로와,보행,공간,삼거리와,연속,보도",
+ "notes": "공공AX 모델링 시리즈(온담시) H03 · 차량과 교통/도로와 보행 공간 · BLEND + GLB · 63,140 tris · 애니메이션 0종 · ZIP 2,455,248 bytes · SHA-256 92c6842d45a889af9ce5b6f56101425565b66679baab307f76224fd74db3c8dc · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

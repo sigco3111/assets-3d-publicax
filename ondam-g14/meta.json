@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 생활폐기물 수거차",
+ "slug": "ondam-g14",
+ "zip": "ondam-g14.zip",
+ "file": "ondam-g14/ondam-g14.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/G14.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, G14)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,g14,차량과 교통,대중교통과 공공차량,animation,blender,ONDAM,G14,대중교통과,공공차량,생활폐기물,수거차,환경미화,쓰레기",
+ "notes": "공공AX 모델링 시리즈(온담시) G14 · 차량과 교통/대중교통과 공공차량 · BLEND + GLB · 122,793 tris · 애니메이션 1종 · ZIP 4,737,260 bytes · SHA-256 2d7085efa2887e8e04de4f898ebdb1bc1970167448146de8f6d67250f107a69c · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

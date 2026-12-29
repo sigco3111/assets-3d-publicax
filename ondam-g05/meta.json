@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 온담시 중형택시",
+ "slug": "ondam-g05",
+ "zip": "ondam-g05.zip",
+ "file": "ondam-g05/ondam-g05.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/G05.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, G05)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,g05,차량과 교통,대중교통과 공공차량,animation,blender,ONDAM,G05,대중교통과,공공차량,중형택시,택시,승용차",
+ "notes": "공공AX 모델링 시리즈(온담시) G05 · 차량과 교통/대중교통과 공공차량 · BLEND + GLB · 73,283 tris · 애니메이션 1종 · ZIP 2,908,794 bytes · SHA-256 15b9f72db30d86b27657193fa7823436f1e34309a317617b8dbf4c6b7012ced1 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

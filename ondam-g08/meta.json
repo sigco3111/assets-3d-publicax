@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 교통약자 이동지원차",
+ "slug": "ondam-g08",
+ "zip": "ondam-g08.zip",
+ "file": "ondam-g08/ondam-g08.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/G08.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, G08)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,g08,차량과 교통,대중교통과 공공차량,animation,blender,ONDAM,G08,대중교통과,공공차량,교통약자,이동지원차,특별교통수단,승합차",
+ "notes": "공공AX 모델링 시리즈(온담시) G08 · 차량과 교통/대중교통과 공공차량 · BLEND + GLB · 97,624 tris · 애니메이션 1종 · ZIP 3,859,689 bytes · SHA-256 7988c39e4bbe57f17aa5ee18bd16a4fca912a04c016f8ef827d02da0dcda0bd8 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

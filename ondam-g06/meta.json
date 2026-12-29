@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 시청 공용 전기차",
+ "slug": "ondam-g06",
+ "zip": "ondam-g06.zip",
+ "file": "ondam-g06/ondam-g06.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/G06.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, G06)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,g06,차량과 교통,대중교통과 공공차량,animation,blender,ONDAM,G06,대중교통과,공공차량,시청,공용,전기차",
+ "notes": "공공AX 모델링 시리즈(온담시) G06 · 차량과 교통/대중교통과 공공차량 · BLEND + GLB · 72,670 tris · 애니메이션 1종 · ZIP 2,894,782 bytes · SHA-256 92bc2e2b29e8f448fb43d5cae2725440a32597811a7f5fd8a653c1aa44c94221 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

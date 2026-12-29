@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 보행 보조 전동스쿠터",
+ "slug": "ondam-g23",
+ "zip": "ondam-g23.zip",
+ "file": "ondam-g23/ondam-g23.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/G23.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, G23)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,g23,차량과 교통,대중교통과 공공차량,animation,blender,ONDAM,G23,대중교통과,공공차량,보행,보조,전동스쿠터,장애인",
+ "notes": "공공AX 모델링 시리즈(온담시) G23 · 차량과 교통/대중교통과 공공차량 · BLEND + GLB · 33,118 tris · 애니메이션 1종 · ZIP 1,519,197 bytes · SHA-256 8df900e9595687d119fb50711f00850aa4fcb7d2675c519ae4a52b872fb94108 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

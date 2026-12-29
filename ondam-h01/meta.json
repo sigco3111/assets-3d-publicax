@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 왕복 2차로 직선 구간",
+ "slug": "ondam-h01",
+ "zip": "ondam-h01.zip",
+ "file": "ondam-h01/ondam-h01.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/H01.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, H01)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,h01,차량과 교통,도로와 보행 공간,static,blender,ONDAM,H01,도로와,보행,공간,왕복,2차로,직선",
+ "notes": "공공AX 모델링 시리즈(온담시) H01 · 차량과 교통/도로와 보행 공간 · BLEND + GLB · 45,204 tris · 애니메이션 0종 · ZIP 1,612,892 bytes · SHA-256 d21ab78acd95cd9c6cdc2f9b5839c627fdeccda7ca31a53cc3f2263acff7b1bb · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

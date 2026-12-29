@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 도로보수 작업차",
+ "slug": "ondam-g13",
+ "zip": "ondam-g13.zip",
+ "file": "ondam-g13/ondam-g13.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/G13.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, G13)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,g13,차량과 교통,대중교통과 공공차량,animation,blender,ONDAM,G13,대중교통과,공공차량,도로보수,작업차,적재함,화물차",
+ "notes": "공공AX 모델링 시리즈(온담시) G13 · 차량과 교통/대중교통과 공공차량 · BLEND + GLB · 121,971 tris · 애니메이션 1종 · ZIP 4,636,027 bytes · SHA-256 e016efbddb49a642c8a012dba5e82fb04d5ca1ab14f2eb3ffa035192c093fe69 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

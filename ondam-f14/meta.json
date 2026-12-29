@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 열차 도착판과 시계",
+ "slug": "ondam-f14",
+ "zip": "ondam-f14.zip",
+ "file": "ondam-f14/ondam-f14.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/F14.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, F14)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,f14,차량과 교통,대중교통 시설,animation,blender,ONDAM,F14,대중교통,시설,열차,도착판과,시계,지하철",
+ "notes": "공공AX 모델링 시리즈(온담시) F14 · 차량과 교통/대중교통 시설 · BLEND + GLB · 7,922 tris · 애니메이션 1종 · ZIP 521,809 bytes · SHA-256 5de5a4de14cd524d503679509df30df948560848b1822f8057cde3beac308e57 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 승강장 가장자리 모듈",
+ "slug": "ondam-f16",
+ "zip": "ondam-f16.zip",
+ "file": "ondam-f16/ondam-f16.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/F16.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, F16)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,f16,차량과 교통,대중교통 시설,static,blender,ONDAM,F16,대중교통,시설,승강장,가장자리,모듈,도시철도",
+ "notes": "공공AX 모델링 시리즈(온담시) F16 · 차량과 교통/대중교통 시설 · BLEND + GLB · 30,133 tris · 애니메이션 0종 · ZIP 1,052,786 bytes · SHA-256 1da635ff3bd7e4f4eac7669fb148e2546caea9ac9077b3a57efd4a7ba656bfcf · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

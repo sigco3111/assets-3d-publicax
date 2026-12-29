@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 24번 저상 시내버스",
+ "slug": "ondam-g01",
+ "zip": "ondam-g01.zip",
+ "file": "ondam-g01/ondam-g01.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/G01.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, G01)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,g01,차량과 교통,대중교통과 공공차량,animation,blender,ONDAM,G01,대중교통과,공공차량,24번,저상,시내버스",
+ "notes": "공공AX 모델링 시리즈(온담시) G01 · 차량과 교통/대중교통과 공공차량 · BLEND + GLB · 141,377 tris · 애니메이션 1종 · ZIP 5,635,191 bytes · SHA-256 0b572bef3fedc6b1c10eb6c87c87953174f94e63014a36d078148cc52e513503 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

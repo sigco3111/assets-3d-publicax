@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 시설 점검용 드론",
+ "slug": "ondam-g24",
+ "zip": "ondam-g24.zip",
+ "file": "ondam-g24/ondam-g24.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/G24.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, G24)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,g24,차량과 교통,대중교통과 공공차량,animation,blender,ONDAM,G24,대중교통과,공공차량,시설,점검용,드론",
+ "notes": "공공AX 모델링 시리즈(온담시) G24 · 차량과 교통/대중교통과 공공차량 · BLEND + GLB · 22,704 tris · 애니메이션 1종 · ZIP 1,055,194 bytes · SHA-256 9458c1adf592f499199a757f54ed9dece009e04467d1e09524277ee1f4ad2e0e · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

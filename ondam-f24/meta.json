@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 온담 공공자전거",
+ "slug": "ondam-f24",
+ "zip": "ondam-f24.zip",
+ "file": "ondam-f24/ondam-f24.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/F24.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, F24)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,f24,차량과 교통,대중교통 시설,animation,blender,ONDAM,F24,대중교통,시설,온담,공공자전거,공유자전거,시내",
+ "notes": "공공AX 모델링 시리즈(온담시) F24 · 차량과 교통/대중교통 시설 · BLEND + GLB · 31,826 tris · 애니메이션 1종 · ZIP 1,545,507 bytes · SHA-256 89997c2b6fefdbe4d62d7e16a9188eb4a3aaf55e31ea309ed6b007c4b596ff5a · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

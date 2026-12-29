@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 소형 노면청소차",
+ "slug": "ondam-g15",
+ "zip": "ondam-g15.zip",
+ "file": "ondam-g15/ondam-g15.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/G15.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, G15)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,온담시,g15,차량과 교통,대중교통과 공공차량,animation,blender,ONDAM,G15,대중교통과,공공차량,소형,노면청소차,노면,청소차",
+ "notes": "공공AX 모델링 시리즈(온담시) G15 · 차량과 교통/대중교통과 공공차량 · BLEND + GLB · 58,676 tris · 애니메이션 1종 · ZIP 2,503,341 bytes · SHA-256 68ae572477ca3cec869d38fc3bcc87e51e43211d1b0a3a1daf9e47bb95c4fe35 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}
