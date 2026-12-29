@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 다시 채움 음수대",
+ "slug": "ondam-q22",
+ "zip": "ondam-q22.zip",
+ "file": "release:ondam-v1/ondam-q22.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Q22.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Q22)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,q22,공공시설,물빛 물길공원,animation,blender,ONDAM,Q22,물빛,물길공원,다시,채움,음수대,공원",
+ "notes": "공공AX 모델링 시리즈(온담시) Q22 · 공공시설/물빛 물길공원 · BLEND + GLB · 32,018 tris · 애니메이션 1종 · ZIP 1,462,064 bytes · SHA-256 0293253da6f1d6fd93eba2b5c60a5ea9db2086c58e351c33097d97334cffa5e3 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 햇솔 배터리 나눔소",
+ "slug": "ondam-r06",
+ "zip": "ondam-r06.zip",
+ "file": "release:ondam-v1/ondam-r06.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/R06.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, R06)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,r06,공공시설,햇솔 자원순환마을,animation,blender,ONDAM,R06,햇솔,자원순환마을,배터리,나눔소,공공",
+ "notes": "공공AX 모델링 시리즈(온담시) R06 · 공공시설/햇솔 자원순환마을 · BLEND + GLB · 72,036 tris · 애니메이션 1종 · ZIP 2,833,932 bytes · SHA-256 9a554fce8f6eabcd2ff9c47902f1084a317c95ea0dd0bb8c5b208ba7886d1f57 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

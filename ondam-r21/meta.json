@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 병뚜껑 화분 공작대",
+ "slug": "ondam-r21",
+ "zip": "ondam-r21.zip",
+ "file": "release:ondam-v1/ondam-r21.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/R21.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, R21)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,r21,공공시설,햇솔 자원순환마을,animation,blender,ONDAM,R21,햇솔,자원순환마을,병뚜껑,화분,공작대,공공",
+ "notes": "공공AX 모델링 시리즈(온담시) R21 · 공공시설/햇솔 자원순환마을 · BLEND + GLB · 26,692 tris · 애니메이션 1종 · ZIP 1,443,449 bytes · SHA-256 418bcc3f31825fcbb6f986bd5dd3baab70221eb18fb9f6641a0f49f8287e4874 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

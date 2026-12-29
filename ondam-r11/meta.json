@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 새봄 순환공방",
+ "slug": "ondam-r11",
+ "zip": "ondam-r11.zip",
+ "file": "release:ondam-v1/ondam-r11.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/R11.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, R11)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,r11,건물,햇솔 자원순환마을,animation,blender,ONDAM,R11,햇솔,자원순환마을,새봄,순환공방,공공,건축물",
+ "notes": "공공AX 모델링 시리즈(온담시) R11 · 건물/햇솔 자원순환마을 · BLEND + GLB · 32,922 tris · 애니메이션 1종 · ZIP 1,581,146 bytes · SHA-256 42032150a080c49ca60e0507687814203596509e915d4b4c599b1e8d75f2fbe9 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 건물"
+}

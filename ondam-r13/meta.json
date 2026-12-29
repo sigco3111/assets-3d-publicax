@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 두 관절 이송 로봇",
+ "slug": "ondam-r13",
+ "zip": "ondam-r13.zip",
+ "file": "release:ondam-v1/ondam-r13.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/R13.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, R13)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,r13,공공시설,햇솔 자원순환마을,animation,blender,ONDAM,R13,햇솔,자원순환마을,관절,이송,로봇,공공",
+ "notes": "공공AX 모델링 시리즈(온담시) R13 · 공공시설/햇솔 자원순환마을 · BLEND + GLB · 21,280 tris · 애니메이션 1종 · ZIP 1,059,069 bytes · SHA-256 e076658b0da895893d2ed90f3660967a93680d8af22c0c52e2b5dd3b1545120f · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

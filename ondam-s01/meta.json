@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 들빛 사륜 트랙터",
+ "slug": "ondam-s01",
+ "zip": "ondam-s01.zip",
+ "file": "release:ondam-v1/ondam-s01.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/S01.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, S01)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,s01,차량과 교통,들빛 농업체험마을,animation,blender,ONDAM,S01,들빛,농업체험마을,사륜,트랙터,농촌",
+ "notes": "공공AX 모델링 시리즈(온담시) S01 · 차량과 교통/들빛 농업체험마을 · BLEND + GLB · 61,995 tris · 애니메이션 1종 · ZIP 2,805,011 bytes · SHA-256 daf5e6af4ebd6bb5e503423f3d8489df74daf3b78f290c6e90dc66dd59b122cf · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 탈것"
+}

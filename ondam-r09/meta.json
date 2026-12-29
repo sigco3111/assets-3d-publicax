@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 햇솔 마을 전력 저장함",
+ "slug": "ondam-r09",
+ "zip": "ondam-r09.zip",
+ "file": "release:ondam-v1/ondam-r09.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/R09.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, R09)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,r09,공공시설,햇솔 자원순환마을,animation,blender,ONDAM,R09,햇솔,자원순환마을,마을,전력,저장함",
+ "notes": "공공AX 모델링 시리즈(온담시) R09 · 공공시설/햇솔 자원순환마을 · BLEND + GLB · 55,926 tris · 애니메이션 1종 · ZIP 2,337,480 bytes · SHA-256 2f8effaf62a14ba205fdfcb3b34f070b38e3a9a0bc9017a7f325f069c68a01c6 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}

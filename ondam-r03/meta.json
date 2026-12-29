@@ -1,0 +1,15 @@
+{
+ "name": "공공AX 온담시 · 손끝 발전 실험대",
+ "slug": "ondam-r03",
+ "zip": "ondam-r03.zip",
+ "file": "release:ondam-v1/ondam-r03.zip",
+ "author": "obundh (공공AX 모델링 시리즈)",
+ "url": "https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/R03.zip",
+ "license": "CC-BY 4.0",
+ "attr": "공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, R03)",
+ "date": "2026-12-29",
+ "tags": "publicax,public-ax,3d,ondam,r03,공공시설,햇솔 자원순환마을,animation,blender,ONDAM,R03,햇솔,자원순환마을,손끝,발전,실험대,공공",
+ "notes": "공공AX 모델링 시리즈(온담시) R03 · 공공시설/햇솔 자원순환마을 · BLEND + GLB · 37,102 tris · 애니메이션 1종 · ZIP 1,894,443 bytes · SHA-256 517b01b534a64ba50b4f11bd210b5285afad106fbc469334576c0ea6e8bcfdb6 · 원본 카탈로그 https://obundh.github.io/public-ax-assets/",
+ "preview": "preview.webp",
+ "kind": "3D 모델"
+}
